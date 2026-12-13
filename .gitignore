@@ -7,6 +7,21 @@
 **/.idea/
 **/.vscode/
 
+# Lab 2 keeps the original course archive, local environment and weights private.
+/Lab2/.local/
+/Lab2/part_2/.venv/
+/Lab2/part_2/**/*.pt
+/Lab2/part_2/**/*.pth
+
+# Publish only the text results, measurements and plots from the Transformer lab.
+!/Lab2/part_2/output/
+/Lab2/part_2/output/**
+!/Lab2/part_2/output/**/
+!/Lab2/part_2/output/**/*.csv
+!/Lab2/part_2/output/**/*.json
+!/Lab2/part_2/output/**/*.png
+!/Lab2/part_2/output/**/*.txt
+
 # User-specific files
 *.rsuser
 *.suo

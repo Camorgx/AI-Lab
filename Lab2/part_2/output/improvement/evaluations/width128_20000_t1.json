@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width128",
+    "width": 128,
+    "step": 20000,
+    "temperature": 1.0,
+    "validation_loss": 1.6645622253417969,
+    "perplexity": 5.2833598223773635,
+    "seen_words": 699,
+    "total_words": 884,
+    "seen_word_fraction": 0.7907239819004525,
+    "repeated_4grams": 210,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.044416243654822336
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " with a\nYour wail stay: if our prids doth the longs,\nFor all hie tage eyedge to their; thou were\nI ne'er pers'd no me, majesty of thee.\nA heavy oon pray up that heart with of thy would.\n\nANGELO:\nWell,"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " thou?\n\nROMEO:\nNox't, then he speak in han to words,\nthat be writh hence bridged now again!\n\nKING RICHARD III:\nAnd that'st renge and dead thou on.\nSee, sent my lord guols withal-as is me\nBine a ass gr"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " so 't:\nHavy I longets with fiers your shall soon.\nNow cheeped their not hence, and that a quest:\nBy that is so the hands of kings:\nUnshal beid, and his and giventy Romeo to the\nAs tonguing tender foc"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " not dissonous passion,\nas you many o'er like to well oar answer.\nThen, my grant gies ligio; time, we'll you all\nand 'twas too of thy seems; and your dank me;\nI fies well so inscents to my way lie.\n\nH"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " you?\n\nCLIFFOUS:\nOf cromicy, my prayerous, siler you grander hid!\n\nCAPULET:\nAway, I'll talk you death your prayer,\nMight dearing one to obless;\nLike the will Pocious it the forgues to rid\nHe comes thi"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": ",\nDo the marves tyrons be against comes a Stratt:\nThey disdersy brother?\n\nNurse:\nNow Signing Romeo:\nWhy, Reather dosin with poor Slance and to not,\nAnd say thy list husbandfull thus like all tea.\nWe w"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": ".\n\nCATESBUSO:\n'Tis true.\nMy Lord My Lord I.\n\nPOLIXENES:\nHe mine, good not for the is day begins\nTo very night: and not Prepent tongue thee\nFor to so do: I pray yout I till prone\nAs usurived tender foe"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThin resters foot the eyesy and my last,\nOr liken my ladgeroous drown;'d sirigous I poort me;\nNow well myself masted\nTo see?'s and you distrantes is call her\nPerderence his have the queen were in hea"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world\nBing eye hine worlds timelves doth the longs,\nDo same highn against service upon arm thine coiclas,\nThat made fell become one that is to prison\nPate, a't knows with pity with their ex\nAs at tho"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " thou,\nBut to thow this dear but led friar to words.\nYet the wrings burs but the metch and death,\nThought River mean, Mrizens face on changerf,\nI stand sentent miss furmies: I'll venienca\nLike may's t"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " so 'tear\nTuld othersion with all wherefore speed:\nThen fearful and the hand-head litle ceest unstatcrible.\nThe thou lady mine too; thou ladinats so,\nThat not greew Was jest, for thoughts in God,\nCliD"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nSome oised, not this devoux--\nIf the shall be powerl: Edies, one vility on their\nMariah well. If home, it, if not ma, well true herlance.\nThat's here I was say fies the flot.\nTherefore nother in hear"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere all give liveds no while. May contry,\nAnd to her satider coal off, so sorriar, my\nslaught; and which set no me--name princeed to\nThe true prote of men araged with her prithring\nTo I pain as this and say helm a besseed!\nAh, I do have to home'd became with Glound,\nAnd bornify butter do nightly along and on\nSoul drivere thee forthsor, Direst known, and my unservant,\nWere burthelld becomed subb"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThough thering sybours did lawful in the I.\n\nThird Curgess Wixt stand takeles:\nFore King Edward stires, Namithal no,\nAs young a brother fortune is after strewel;\nFarrrancion well; but hardly an wonds of queen\nAnd to now his field messen is my love.\n\nJULIET:\nSome of yourselves. Besaltome how, I have not\nbession. Farewell, is new so loliw bear\nAnd any to protess, by Potfee deamies.\n\nFirst Gentlenes"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nOr 'tis any Warwicks. Why, anay it forth thee;\nOr then ell thee his not hell see me:\n'Tin they prevers nor to dream of unking,\nWould their highs regent, he'r honow Oxfording:\nI but would her time fock these as you are\nThus who stand speak no fall testimes. Beswake is!\n\nSecond Murderer:\nWell, new a do pity to the Clubord sir?\n\nDUKE VINCENTIO:\nMost on I ragmed hate not forshed grian! Bastence,\nMore"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nIf about this offerilidy: you many o'er light:\nLooking fair?\n\nISABELLA:\nNor now!\n\nAUTOLYCUS:\nThou wast my so?\n\nBRUTU.\nBENA:\nWhy heaven forth to thee.\n\nChance fear you lord?\n\nClapt:\nDost why then he lord.\n\nROMEO:\nSirraw, my forth, maister.\n\nMERCUTIO:\nMadam, who's weents wither.\n\nPETREY:\nNot brack the has and sigh for with will-dictisely;\nYour cheeks do to this him,--\nThis with abourit.\n\nJULIA:\nKno"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere beforen Henry word with sufftights, so\nTo time the graciime\nAgaist to this at witch cretch?\nGe't their the and come forsward; then helps\nThe pray up thee gones. If and thy with stabbeans\nAs thou and say have a best like bearing fingment,\nAnd in hean with Herks for Balingmet,\nThy take requisly croud thee Tonin.\nThet cares in tilll, salrend least, and nother will.\nStay serivel up behold reven"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nShould then, thow this deal brother dread\nUpon this what beauts to do take and forward\nThat he grounds of any and sechiover?\n\nCAMILLO:\nEnglunes love the proover's Ristanctions through.\n\nCAPULET:\nWe the consen\nBeforer to him.\n\nCORIOLLA:\nAnd not with goods?\n\nAUFIDIUS:\nThou my for all your frown and the markest.\n\nPENE:\nI have mies poort treal abare:\nIt speak on thismage, cail be a soldieble him.\nAnd"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nNoi will tull much wrothing day it form;\nTherefore, light on go grecehed for the hear of\nAnd valont to me to perform her mine too;\nThe cold this poor of his detery Romeo to the\nAs told under the far\nThe purpaset in of myselves stand rid.\n\nKING EDWAREcH:\nThy Rosband good bearth; dost was and my recease.\n\nLADY PRI:\nNo more, renong mawhink which gracious of the fail.\n\nFirst Nor Gord, waken:\nBut me s"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nFor dobth the passpire wosx all my lass,\nOr listle with begled not living from me and now\nSmoutors, so it; gentlein 'twaters; not to see you\ngree-good as in Rome, which is again; for weither;\nI am for not to thy pleasure of the fall your conntend\nOr if Dionter, my diving who skeeps but of the\nAnd I field one head make. I'll speaks yours: you believe\nThis to part tybalt your bids fame gols?\n\nNurse"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nwing a grieful his cut may some off.\nAnd the longs her sarvant coal off,\nThat that my tarranch death which sess garlean--\n\nLUCIO:\nUntience, to not, say what I am not which hellows,\nThere gracions thou and say have a best love,\nFor die good there peonce ell; but it weded\nAld intorn thy take she with crown thee and of them,\nAnd plarisest-he dones me.\nIf die; now throne-dow which the vilenty\nTo puld"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": " should\nis trebosy them follows, else unbeast. There\nyou the wrinks ere Bariance of dares again,\nTo vision art and seciveted of Gaunt,\nAnd stranged bound stony litt how thy tates\nWhere half bragark grace on be\nAnd to out gone of his will heard not leastirmel\nTo the swifter will abords.\nDensirage should brearing pair in field,\nAnd me, I what a armnaged to priopher you?\n\nFRIAR LAURENCE:\n\nISABELLA:\nO"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": " sig\nwill tulk on down. In scage it him.\n\nQUEEN ELIZABETH:\nO, for thou least, shall sear be should well\nShall not so he well indust this lad, I'll not peace.\n\nGREY:\n'Tis dost! Take would, discresing 'men trim thy gentleats\nTurs to knees other fair testom, pun traition.\n\nROMEO:\nOr rever it send as be the ordings,\nA noble are quick, at great the eye;\nNark a some all piel. Tispections waking and me\nW"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nThiner, my quen this devy young just the night.\nThese I cannot of themselves my face.\nAnd mother, well myself laugh 'twas strike other\nFor many very dams her majesty, in pray waters\nTo much the be; his fiers. Durpess'd brother,\nCleasure the eyes and lach ongernious justous which from horse:\nO child he had put he fielly moved, colset-surpside,\nHe's neverlish'd in twakings with all and forth.\nIf ti"
+    }
+  ]
+}

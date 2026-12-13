@@ -1,13 +1,28 @@
 #!/usr/bin/env python3
+import argparse
+import csv
 import math
+from pathlib import Path
+from time import perf_counter
 import numpy as np
-import pandas as pd
 import random
 import torch
 import torch.nn as nn
 import torch.nn.functional as func
-from tqdm import tqdm
 from typing import List
+
+
+batch_size = 16
+block_size = 256
+max_iters = 10000
+eval_interval = 200
+learning_rate = 1e-4
+device = "cpu" if not torch.cuda.is_available() else "cuda"
+eval_iters = 200
+n_embd = 64
+n_heads = 8
+n_layers = 6
+DEFAULT_TEMPERATURE = 0.8
 
 
 class CharTokenizer:
@@ -37,64 +52,59 @@ class CharTokenizer:
 
 
 class Head(nn.Module):
-    """single head of self-attention"""
+    """Causal attention with independent heads evaluated in parallel."""
 
-    def __init__(self, head_size):
+    def __init__(self, head_size, head_count=1, width=n_embd):
         super().__init__()
         self.head_size = head_size
-        self.Key = nn.Linear(n_embd, head_size, bias=False)
-        self.Query = nn.Linear(n_embd, head_size, bias=False)
-        self.Value = nn.Linear(n_embd, head_size, bias=False)
-        # End of your code
-        self.register_buffer("tril", torch.tril(torch.ones((block_size, block_size), dtype=torch.bool)))
+        self.head_count = head_count
+        self.Key = nn.Linear(width, head_count * head_size, bias=False)
+        self.Query = nn.Linear(width, head_count * head_size, bias=False)
+        self.Value = nn.Linear(width, head_count * head_size, bias=False)
+        self.register_buffer("tril", torch.ones(block_size, block_size, dtype=torch.bool).tril(),
+                             persistent=False)
 
     def forward(self, inputs, mask=None):
-        """
-        input: tensor(batch, block_size, n_embd)
-        return out: tensor(batch, block_size, head_size)
-        """
-        q = self.Query(inputs)
-        k = self.Key(inputs)
-        v = self.Value(inputs)
-        scores = torch.matmul(q, k.transpose(-1, -2)) / math.sqrt(self.head_size)
-        seq_mask = torch.tril(torch.ones((scores.shape[1], scores.shape[2]), dtype=torch.bool)).to(device)
-        if mask is None:
-            mask = seq_mask
-        else:
-            mask |= seq_mask
-        scores.masked_fill(mask, -1e9)
-        attention = nn.Softmax(dim=-1)(scores)
-        out = torch.matmul(attention, v)
-        # End of your code
-        return out
+        batch, time, _ = inputs.shape
+        shape = (batch, time, self.head_count, self.head_size)
+        q = self.Query(inputs).view(shape).transpose(1, 2)
+        k = self.Key(inputs).view(shape).transpose(1, 2)
+        v = self.Value(inputs).view(shape).transpose(1, 2)
+        # The caller marks blocked keys with True. SDPA marks allowed keys with True.
+        allowed = None
+        if mask is not None:
+            if mask.ndim == 3:
+                mask = mask.unsqueeze(1)
+            allowed = self.tril[:time, :time] & ~mask
+        heads = func.scaled_dot_product_attention(q, k, v, attn_mask=allowed,
+                                                  is_causal=mask is None)
+        # Join all heads at each time step before projecting back to the residual.
+        return heads.transpose(1, 2).reshape(batch, time, self.head_count * self.head_size)
 
 
 class MultiHeadAttention(nn.Module):
-    def __init__(self, head_size):
+    def __init__(self, head_size, width=n_embd):
         super().__init__()
         self.head_size = head_size
-        self.heads = nn.ModuleList([Head(head_size) for _ in range(n_heads)])
-        self.linear = nn.Linear(n_heads * head_size, n_embd)
-        self.layer_norm = nn.LayerNorm(n_embd)
+        self.heads = Head(head_size, head_count=n_heads, width=width)
+        self.linear = nn.Linear(n_heads * head_size, width)
+        self.layer_norm = nn.LayerNorm(width)
         # End of your code
 
     def forward(self, inputs, mask=None):
-        batch = inputs.shape[0]
         residual = inputs
-        attentions = torch.stack([head(inputs, mask) for head in self.heads])
-        attentions = attentions.permute(1, 2, 0, 3)
-        attentions = attentions.transpose(1, 2).contiguous().view(batch, -1, n_heads * self.head_size)
+        attentions = self.heads(inputs, mask)
         attentions = self.linear(attentions)
         out = self.layer_norm(residual + attentions)
         return out
 
 
 class FeedForward(nn.Module):
-    def __init__(self):
+    def __init__(self, width=n_embd):
         super().__init__()
-        self.conv1 = nn.Conv1d(in_channels=n_embd, out_channels=256, kernel_size=1)
-        self.conv2 = nn.Conv1d(in_channels=256, out_channels=n_embd, kernel_size=1)
-        self.layer_norm = nn.LayerNorm(n_embd)
+        self.conv1 = nn.Conv1d(in_channels=width, out_channels=256, kernel_size=1)
+        self.conv2 = nn.Conv1d(in_channels=256, out_channels=width, kernel_size=1)
+        self.layer_norm = nn.LayerNorm(width)
         # End of your code
 
     def forward(self, inputs):
@@ -106,10 +116,10 @@ class FeedForward(nn.Module):
 
 
 class Block(nn.Module):
-    def __init__(self):
+    def __init__(self, width=n_embd):
         super().__init__()
-        self.self_attention = MultiHeadAttention(n_embd // n_heads)
-        self.feed_forward = FeedForward()
+        self.self_attention = MultiHeadAttention(width // n_heads, width)
+        self.feed_forward = FeedForward(width)
         # End of your code
 
     def forward(self, inputs, mask=None):
@@ -120,15 +130,18 @@ class Block(nn.Module):
 
 
 class Transformer(nn.Module):
-    def __init__(self):
+    def __init__(self, width=n_embd):
         super().__init__()
+        if width <= 0 or width % n_heads:
+            raise ValueError("Width must be a positive multiple of the head count")
+        self.width = width
 
         def get_encoding_table(n_position):
             def cal_angle(position, hid_idx):
-                return position / np.power(10000, 2 * (hid_idx // 2) / n_embd)
+                return position / np.power(10000, 2 * (hid_idx // 2) / width)
 
             def get_angle_vec(position):
-                return [cal_angle(position, hid_j) for hid_j in range(n_embd)]
+                return [cal_angle(position, hid_j) for hid_j in range(width)]
 
             sinusoid_table = np.array([get_angle_vec(pos_i) for pos_i in range(n_position)])
             # dim 2i
@@ -137,10 +150,10 @@ class Transformer(nn.Module):
             sinusoid_table[:, 1::2] = np.cos(sinusoid_table[:, 1::2])
             return torch.FloatTensor(sinusoid_table)
 
-        self.emb = nn.Embedding(n_vocab, n_embd)
-        self.pos_emb = get_encoding_table(block_size + 1)
-        self.layers = nn.ModuleList([Block() for _ in range(n_layers)])
-        self.linear = nn.Linear(n_embd, n_vocab, bias=False)
+        self.emb = nn.Embedding(n_vocab, width)
+        self.register_buffer("pos_emb", get_encoding_table(block_size + 1), persistent=False)
+        self.layers = nn.ModuleList([Block(width) for _ in range(n_layers)])
+        self.linear = nn.Linear(width, n_vocab, bias=False)
         # End of your code
 
     def forward(self, inputs, labels=None, mask=None):
@@ -148,8 +161,8 @@ class Transformer(nn.Module):
         inputs: tensor(batch_size, context)
         """
         # embedding:(batch, context, embedding)
-        batch, context = inputs.shape
-        attention = self.emb(inputs) + torch.stack([self.pos_emb[:context]] * batch).to(device)
+        context = inputs.shape[1]
+        attention = self.emb(inputs) + self.pos_emb[:context]
         for layer in self.layers:
             attention = layer(attention, mask)
         logits = self.linear(attention)
@@ -161,92 +174,127 @@ class Transformer(nn.Module):
         else:
             batch, time, channel = logits.shape
             logits = logits.view(batch * time, channel)
-            labels = labels.view(batch * time)
+            labels = labels.reshape(batch * time)
             loss = func.cross_entropy(logits, labels)
         return logits, loss
 
-    def generate(self, inputs, max_new_tokens):
+    @torch.inference_mode()
+    def sample_continuations(self, prefix, max_new_tokens, temperature, rngs):
+        if not prefix:
+            raise ValueError("Generation requires a nonempty prefix")
+        if not math.isfinite(temperature) or temperature <= 0:
+            raise ValueError("Temperature must be finite and positive")
         self.eval()
-        with torch.no_grad():
-            for _ in range(max_new_tokens):
-                padding = inputs + [0] * (block_size - len(inputs))
-                mask = [[False] * len(inputs) + [True] * (block_size - len(inputs))] * block_size
-                mask = torch.tensor(mask, dtype=torch.bool, device=device)
-                tensor = torch.stack([torch.tensor(padding)]).to(device)
-                logits = self(tensor, mask=mask)[0][0][len(inputs) - 1]
-                softmax = func.softmax(logits, dim=-1)
-                res = random.choices(range(n_vocab), weights=softmax, k=1)[0]
-                inputs.append(res)
-        # End of your code
+        tokens = torch.tensor(prefix[-block_size:], device=self.emb.weight.device).expand(len(rngs), -1)
+        continuations = [[] for _ in rngs]
+        for _ in range(max_new_tokens):
+            logits = self(tokens)[0][:, -1]
+            probabilities = (logits / temperature).softmax(-1).tolist()
+            next_ids = [rng.choices(range(n_vocab), weights=p, k=1)[0]
+                        for rng, p in zip(rngs, probabilities)]
+            for continuation, token in zip(continuations, next_ids):
+                continuation.append(token)
+            tokens = torch.cat((tokens, tokens.new_tensor(next_ids)[:, None]), dim=1)[:, -block_size:]
+        return continuations
+
+    def generate(self, inputs, max_new_tokens, temperature=DEFAULT_TEMPERATURE):
+        inputs.extend(self.sample_continuations(inputs, max_new_tokens, temperature, [random])[0])
         return inputs
 
 
-def get_batch(split):
+def get_batch(split, generator=None):
     data = train_data if split == "train" else val_data
-    ix = torch.randint(len(data) - block_size, (batch_size,))
-    x = torch.stack([data[i: i + block_size] for i in ix])
-    y = torch.stack([data[i + 1: i + block_size + 1] for i in ix])
-    x, y = x.to(device), y.to(device)
-    return x, y
+    ix = torch.randint(len(data) - block_size, (batch_size,), generator=generator)
+    window = data.unfold(0, block_size + 1, 1)[ix].to(device)
+    return window[:, :-1], window[:, 1:]
 
 
 @torch.no_grad()
-def estimate_loss(model):
+def estimate_loss(model, generator=None):
     out = {}
+    was_training = model.training
     model.eval()
     for split in ["train", "val"]:
-        losses = torch.zeros(eval_iters)
-        for k in range(eval_iters):
-            x, y = get_batch(split)
-            logits, loss = model(x, y)
-            losses[k] = loss.item()
-        out[split] = losses.mean()
+        losses = []
+        for _ in range(eval_iters):
+            x, y = get_batch(split, generator)
+            _, loss = model(x, y)
+            losses.append(loss)
+        out[split] = torch.stack(losses).mean().item()
+    model.train(was_training)
     return out
 
 
-def generate(model, prefix):
+def generate(model, prefix, temperature=DEFAULT_TEMPERATURE):
     context = encode(prefix)
-    print(decode(model.generate(context, max_new_tokens=200)))
+    print(decode(model.generate(context, max_new_tokens=200, temperature=temperature)))
 
 
-def train(model):
+def train(model, *, steps=max_iters, destination=None, checkpoints=(), generator=None,
+          seed=2023, resume=None):
+    destination = output_dir if destination is None else Path(destination)
+    if steps < 1 or any(not 0 < step <= steps for step in checkpoints):
+        raise ValueError("Checkpoints must lie within the requested training run")
+    if generator is None:
+        generator = torch.Generator().set_state(torch.get_rng_state())
     optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate)
-    record = []
-
-    for it in tqdm(range(max_iters)):
-
-        if it % eval_interval == 0:
-            losses = estimate_loss(model)
-            print(
-                f"\nstep {it}: train loss {losses['train']:.4f}, val loss {losses['val']:.4f}"
-            )
-            record.append([it, f"{losses['train']:.4f}", f"{losses['val']:.4f}"])
-
-        inputs, labels = get_batch("train")
-
-        logits, loss = model(inputs, labels)
-        optimizer.zero_grad(set_to_none=True)
-        loss.backward()
-        optimizer.step()
-    torch.save(model, f'../output/model_{max_iters}.pth')
-    pd.DataFrame(record, columns=['iter', 'train loss', 'val loss'])\
-        .to_csv(f'../output/loss_{max_iters}.csv', index=False)
-
-
-# define the hyperparameters
-batch_size = 16
-block_size = 256
-max_iters = 10000  # set the number of training iterations as you like
-eval_interval = 200
-learning_rate = 1e-4
-device = "cpu" if not torch.cuda.is_available() else "cuda"
-eval_iters = 200
-n_embd = 64  # d_model
-n_heads = 8
-n_layers = 6
+    config = dict(width=model.width, batch_size=batch_size, block_size=block_size, heads=n_heads,
+                  layers=n_layers, learning_rate=learning_rate, eval_interval=eval_interval,
+                  eval_iters=eval_iters, seed=seed, vocabulary=chars)
+    history = []
+    start_step = 0
+    if resume is not None:
+        saved = torch.load(resume, map_location="cpu", weights_only=True)
+        if saved["config"] != config or saved["step"] > steps:
+            raise ValueError("Checkpoint configuration or step is incompatible with this run")
+        model.load_state_dict(saved["model"])
+        optimizer.load_state_dict(saved["optimizer"])
+        generator.set_state(saved["batch_rng"])
+        torch.set_rng_state(saved["torch_rng"])
+        random.setstate(saved["python_rng"])
+        if saved["cuda_rng"] is not None and model.emb.weight.is_cuda:
+            torch.cuda.set_rng_state(saved["cuda_rng"], model.emb.weight.device)
+        history, start_step = saved["history"], saved["step"]
+    destination.mkdir(parents=True, exist_ok=True)
+    started = perf_counter()
+    with (destination / f"loss_{steps}.csv").open("w", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["iter", "train loss", "val loss"])
+        writer.writerows(history)
+        for it in range(start_step, steps + 1):
+            if (it % eval_interval == 0 or it == steps) and (not history or history[-1][0] != it):
+                # Off-cycle final evaluations must not shift batches after a resume.
+                eval_rng = generator if it % eval_interval == 0 else generator.clone_state()
+                losses = estimate_loss(model, eval_rng)
+                row = [it, losses["train"], losses["val"]]
+                history.append(row)
+                writer.writerow(row)
+                stream.flush()
+                print(f"step {it:5d}  train {losses['train']:.4f}  val {losses['val']:.4f}"
+                      f"  elapsed {perf_counter() - started:.1f}s", flush=True)
+            if it in checkpoints and (resume is None or it != start_step):
+                checkpoint = destination / f"step_{it}.pt"
+                temporary = checkpoint.with_suffix(".tmp")
+                torch.save(dict(step=it, model=model.state_dict(), optimizer=optimizer.state_dict(),
+                                config=config, history=history, batch_rng=generator.get_state(),
+                                torch_rng=torch.get_rng_state(), python_rng=random.getstate(),
+                                cuda_rng=torch.cuda.get_rng_state(model.emb.weight.device)
+                                if model.emb.weight.is_cuda else None), temporary)
+                temporary.replace(checkpoint)
+            if it == steps:
+                break
+            inputs, labels = get_batch("train", generator)
+            _, loss = model(inputs, labels)
+            optimizer.zero_grad(set_to_none=True)
+            loss.backward()
+            optimizer.step()
+    if steps not in checkpoints:
+        torch.save(model.state_dict(), destination / f"model_{steps}.pth")
 
 # read the dataset
-with open("../data/input.txt", "r", encoding="utf-8") as f:
+part_dir = Path(__file__).resolve().parents[1]
+output_dir = part_dir / "output"
+with (part_dir / "data" / "input.txt").open(encoding="utf-8") as f:
     text = f.read()
 chars = sorted(list(set(text)))
 
@@ -261,7 +309,29 @@ train_data = torch.tensor(encode(text[: -len(text) // 10]), dtype=torch.long)
 val_data = torch.tensor(encode(text[-len(text) // 10:]), dtype=torch.long)
 
 if __name__ == '__main__':
-    # define the model
-    transformer = Transformer().to(device)
-    train(transformer)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--device", default=device)
+    parser.add_argument("--seed", type=int, default=2023)
+    parser.add_argument("--width", type=int, default=n_embd)
+    parser.add_argument("--steps", type=int, default=max_iters)
+    parser.add_argument("--output-dir", type=Path, default=output_dir)
+    parser.add_argument("--checkpoint-at", nargs="+", type=int, default=[])
+    parser.add_argument("--resume", type=Path)
+    args = parser.parse_args()
+    device = args.device
+    torch.manual_seed(args.seed)
+    random.seed(args.seed)
+    # Match the original 64-wide run's minibatch stream at every model width.
+    transformer = Transformer()
+    generator = torch.Generator().set_state(torch.get_rng_state())
+    if args.width != n_embd:
+        torch.manual_seed(args.seed)
+        transformer = Transformer(args.width)
+    if torch.device(device).type == "cuda":
+        torch.backends.cudnn.allow_tf32 = False
+    transformer = transformer.to(device)
+    print(f"torch={torch.__version__} device={device} seed={args.seed} "
+          f"parameters={sum(p.numel() for p in transformer.parameters())}", flush=True)
+    train(transformer, steps=args.steps, destination=args.output_dir, checkpoints=args.checkpoint_at,
+          generator=generator, seed=args.seed, resume=args.resume)
     generate(transformer, "What studied torments, tyrant, hast")

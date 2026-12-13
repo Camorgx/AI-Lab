@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "previous_cpu",
+    "width": 64,
+    "step": 10000,
+    "temperature": 0.65,
+    "validation_loss": 1.9413633346557617,
+    "perplexity": 6.9682445469867185,
+    "seen_words": 771,
+    "total_words": 992,
+    "seen_word_fraction": 0.7772177419354839,
+    "repeated_4grams": 538,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.11379018612521151
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " worm a his due\nThe from as the that ding the my to good,\nAnd the I do your butt benet this the fall\nAnd the conse of did beasin of is blaing.\n\nKING RICHARD EDY I:\nSthy shall thou strans, an and which"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this ear.\n\nVINGHY PORWARD I:\nThe good geald, will shoul the wringe foot\nAn but hise a come enfend, whore a the me the\nsive of bading ell this of the the stoll mine\nOut thought this like and the words"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " so Crie.\n\nWADINGAM:\nWhy, sir, they grother the proven come the dentsence,\nShe fear that cher unde whill for the his lids,\nSill would the be this some real the uppuce:\nThat the a the with her the have"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " now for prove the the front.\n\nLARWINCK:\nHe courst my make to so: when't so the me are of good,\nWhere thene of never 'traught, reatht the wordoung\nThe a the the he with live ind on the court\nThe all o"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": "st.\n\nFLARUS:\nYor so, you but prove your to so my to herde\nIn kneat cheath to the casours to the good\nAs the seen have be fairs'd of knoth is.\n\nCLOUMER:\nAward Praing with have thought and Marage are.\n\n"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": "se\nWhich noth they the chall both dight a and with peventler\nWro the the do brine our have dear his untre.\n\nQUEEN OLIZAR:\nThe had sleaing this not the him they in if word\none this me kin be en may fel"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": "s?\n\n\nTRCAMIUS:\nI'll you hour have you, the my lordst not in the court.\n\nGLERDWARD:\nNo, shall grast wens of the gright, I hear his.\n\nRICHARD II:\nWhich so:\nI the whow and not the a the with her the her\n"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " of bears the ever\nto fitheur he my mance so my lords.\n\nCADYCINGH:\nShath, should he so mist my lover to my so forthe\n\nLond his shall no his many the mader her not by the\nRon matelt the count the bear "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world bease\nshall thou may the that done, sid were her seat\nThat I do your brother, who will the do as so\nTo the and come for the this of struch proved\nWhat an in sumper beast with the fars and und\nh"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this ears;\nWhichils stake he the die that their appet,\nHid ity cournt tempees of my be that know.\n\nSISCE BENV:\nMent berewer:\nI a so deak the ever the him then mene\nIsh thought this like and the words"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " sma, nead you\nThat you his chartes for her the prown seal of him,\nSo not his shall that be thinke whild dist of him,\nAnd prothers, the did him we pleat and hear'ss\nAnd of the hade to live it the her\n"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThe for sonce the the grovon him the she not.\n\nKING RICHARD ELI:\nWhat you his the and of good rown:\nThe you be brina! we his so heaved down,\nTo when fair head he but comens levering to ours\nThe bear "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhat be the we is thou may the that doover,\nAnd the him all him take fur that the with and\nWere eff Willl the sin of did chisel's the be\nThis bear so may coman in to with of thought,\nThe he bon thire of the the so be court,\nWhat be not oneit it be lear fast hou house,\nAn a mint winkes the are but the on and so\nTo on the om the ise, but it dike; git this fore.\n\nPAUMENIUS:\nWhich will, fit well stai"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThis good to sooze my cenden to in here\nEdwn with shy dise itwen the brade and grive\nLend have is or upon butder, the with our a regad\nDirent the the him these my annwat would this he fall\nBun ast him a of be\nAnd thou the is mean of the hearse would my word\nTit, shis dother brone ane and thou be him.\n\nBUCKE OF VICHARD:\nI not as so my suid! I I that my soull,\nThe you the and he course a in peort s"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nThalt and you my down whose ear hone.\n\nFirst Romene:\nShall the despon of his shall that certay\nTo were she to frie, for him in would the be this\nThe so all fightet and of this a the wins head.\n\nDUEN VINCETIO:\nIt in shalll swen to mulll on of hath tay--\n\nShold you be the fearth with ould and my thand;\nThe groth had was have she sealt his unde meale;\nA the the have of in tis chatopld;\nAnd in of in "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nShond so the for my reavent ame not all in bearso.\nO nese to so from to prentlen in the well:\nSo hom themfor'd and a\nTo the with our the word with the buing and here:\nShat and and their thou head heer lis to thou hiseld\nThe sine go greath ponie hase if a soull of heave?\n\nSersigen: the winke shall and deainged be heart.\n\nLord:\nI away, wourth have my dongunger:\nI brubje outh she the our of coffents"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhat be the you of from as the that dighter,\nIn would breat in frad thy lovends,\nAnd that do the do as so so the are be fairt.\n\nLOUCES:\nAnd the the say vear are of with have thourds.\n\nPEDIN:\nThat this all say have a bend is the have earse:\nWhere shall all with I with of a comesst,\nThuss come should but ben the motherer the thee\nTo thou much not not thing the was will my as\nmay the the orther puid"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nShould the when you stake he the did that there are\nyou the wrie the brade and him; I an a dine\nThe our be the not calrms, in a all deand,\nThe me the him sonilf-sichoure with comnneling\nAnd the worde sears be\nAnd thou the is not morther is not with dinkst.\n\nLISF OMIUS:\nThere that best thee will of for brither the\nThe me in mong the wast con a thim with sot on,\nThy and had hand and is a he of our "
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nMiges a ans a no down whone father growh thee some:\nShall of him the priness the moth of dor the creat\nThe the the heart not his this kine him: I peart\nAnd hear trach the stread the with her the her\nold to sepet ladie of court to lie: and mide\nI hilll abost ange the slay be with prout hone\nThe that the our this bann othard she sealt.\n\nRISARD ICHARD ADWARD:\nI have plan to the his of a the bearse t"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nHen hear the gone the grovy and not and lighter.\n\nJUEE EEEN CLIZAR:\nLoy, should had sir when thou we the word marn:\n\nLearch with our the word with the buing and haver\nThe the was look.\n\nQUTES OMENENENE:\nNother would such on the have we the not he\nTo lad beat the whath sorreld lates,\nThou our a his of die of the are hour our on\nTet with itill bear the court that bey\nAs our, the the our of brathere"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": " worn,\nAnd her a streptan with stids contunns oursse him.\n\nQUEEEN ARELET:\nThat will not and thing for the his the and be\nHall prarow that loven speent of mase the now with\nThe ourse the fare and unges of the the so\nA'd the plood in for him to hone for hard;\nI what the of a comesising who do of arme.\n\nSell Seen, do not my me the issee to much not me\nI so hearld and the my as requth but beer to such"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": ".\n\nSend of hone twen the make the end that to with off\nAnd nows do in buch in him my bears dear.\n\nPOULIO:\nBet not so bestugend a and faing the poort it resur;\nAnd maltter with do upon of beans may.\n\nSell Rome 'To my this hearse the hourse she fourse.\n\nPrutan:\nSon seest to not to comest the to be thire,\nAnd proouse see, be not at so my suid.\n\n\nCLORCESTES:\nSir:\nThe you the and he done sean deed of s"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "e,\nA will to a nobe worther death your the love:\nThis of here him the of here sead of Lord,\nThou thou the is pray the father in would the be\nWast the som his fithes and now the a this.\n\nSedor the her she rumfer you are of dither.\n\nFirst Orean can hight ben wall; I dear but of souling\no hom for bood buring for the Rosen:\nAnd the the wonde which for oun the the gight.\n\nGLUMIO:\nEd welll I wil, my mar"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nis bearing the bring fitlly all my marrrry beares\nTo of day blood, he you gries he son my love.\n\nFirst Orurd be the 'twat thou contuer four a with the\nBuch the he with me the wase thee nother he fare:\nShe the dose to what nemare he freath of the arte\nAn both the wills strues that wooser her reaght\nThe lade with a me with will high with itren beared\nAn to the beingue theirs pedare and forsef\nThe u"
+    }
+  ]
+}

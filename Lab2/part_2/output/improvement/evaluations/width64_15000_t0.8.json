@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width64",
+    "width": 64,
+    "step": 15000,
+    "temperature": 0.8,
+    "validation_loss": 1.8645702600479126,
+    "perplexity": 6.453162108457099,
+    "seen_words": 631,
+    "total_words": 895,
+    "seen_word_fraction": 0.7050279329608938,
+    "repeated_4grams": 339,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.0717005076142132
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world all'd\nhad stoming as the tilte sourt of thou feld.\n\nQUEEN SALENCY:\nThat us are, was comome encated is but hath\nAnd chis: I so that is to our stan ventaly\nFor whose be then with stach I seat, bu"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this dened.\n\nNurver:\nThe and the did than to with pevengle's young do\nWand apon sove have decled tithing adviner stailtate!\nOmach, shall this of the she quiet meen\nIs do with excuse not cleas.\n\nSecon"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " so 'tid ant a more.\nThoughin, they forther the oppones,\nAnd head the once sond defire shall eye;\nAs that is some the ease precryip's thee\nDishmiered the her entlys angencly. I all too my goo.\nAnd foe"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " me;\nAnd oned forthing how your forth the one,\nOnight make to queet, how nother-did some the to to\nthe mery make the 'twas streed of my diste\nTo the mach'd is not by the good dranthing.\n\nPOUCENE:\nI ha"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": ",\nUnle behing, I revert of our stray'd surrme\nTo the him all hight\nAnd your bround thy tass thing dichs some,\nThe and come for the this of this not,\nSay uncrack in to with plings your preant\nAs are hi"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": ",\nDuke greatured your the beaken hear than\nby words fuld the wulke have I shame ends again!\nAnd is pritor absted for betty poor a speain,\nThis of the she risove of Forgen't.\n\nRICHORS:\nMadant, I arm ho"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": ":\nO 'till to a more worthoun easset forne.\n\nMERCUTIO:\nO hath good this me forme hath father,\nAs prether of the done in as mine;\nYou this madefer: sir, no loth honow\nAnd of this a this her heads in foe"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThine, there eremish.\n\nWARqS:\nNore, I is poing:\nWhere I cansce of themsen, these fast of flist.\nFor rights, I never 'twas streed streed surre:\nTo lord buing Sich but eneath let prisent on were\nManing"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world\nAnd her Their worses theer at diestion\nHigner him, comen coald furend this asmper\nWhat the did upon the'st and come entriang.\nOncice, to not so may combrale suck.\n\nCLARIO:\nYour so I sain' unter"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": "!\nAs seer lower! you stake he speak have dayins:\nAnd your compy'd the bracin the mese fare\nDhath stot with brother thangess of backence childs\nThe the him to well lany, throw think he'st\nAnd the volds"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": ",\nOf will to a murdest uppon gastet,\nThis their of the channor the prinembenous cannot\nShall freenct till my recurtion as mine tooN\nWhich a himed the some of herefuce the this fact,\nWith he say lesme "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThinghterent forthing how your flown\nThe planters my laie-not, in, herther they fears,\nHope to thee steeture he sige\nTo the with streed surp, with the bulke and her.\n\nKING EDWARD IV:\nWell you lid in "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere being you one wors. Nother ause,\nWhich my to her sanid sain a shreepe.\n\nROMEO:\nNo thee the did very soble hath come entriang.\nOn say, tilke the matter an is sugterach,\nThouse the dank and wen the him as help a belie.\n\nSecond Emard.\n\nRUEET:\nShe be heaveher\nIs we ree cheent, night wart's servis crike the lands!\nBut the the is to uss saind's me hise easse.\n\nPAULENT:\nWencome with, hath, the wan"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThough the were you prach hearted in than\nYour have your clayted thee take are forth have\nAnd firlitous a coure.\n\nPAREY:\nSome back, and is the meet is seeppet of makes!\n\nWAREY VIV:\nMurcch, and I wearch and chame, to not like of lifcke\nThe her ouse helpy, leather show for row,\nWhat it bomest-fearles the this senge see:\nFor the well no treame a the my rounder.\n\nISAUS:\nWe a he go door than find ston"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nSin you art a more worthing father,\nThis their onguly be king the pring,\nAnd the ling shall freenct that is solvere\nOf undered's think did him, and his againe,\nInt Marke thee hangerous the say in foer these.\nHey hand I longuer to might on of hath tay;\nAnd we to breake come it our to ulld she,\nAnd a the on the recant of bring of a dure.\n\nVORINIO:\nCome that on head, find with chough wangger the in "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nNot for speend apppor how your forth\nThe poing on my lagachain, and myself,\nHere gaster's mening holds know,\nAnd me 'twas string prost forth to the mach;\nComand have comed and and thee my unteme,\nBhath he the drought with never hed freend their fall.\n\nBADY TORK:\nWhatch thought I how thou nort bedicke for reving!\n\nISARIUS:\nO remo your usaye, find not show.\n\nPOLIXESg ERIZESTHAM:\nThe our off the my "
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere chepent I son word with the will to the this felch\nTo him take fure, There as with of bread sabser.\nAnd so all come for the this of this not.\nBef what I am now with pitter with steant\nAnd the the him as heir be done sit dead.\n\nDUKE VINCENTIO:\nBe charte you tonce be childs with you\nCome this their beher nestred upon hate of rown;\nWhich mist in this his sublet a splick.\n\nNESCKEWA:\nNow the war"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThis give to they slet encinder in her,\nA there but your be wrieft fors comens.\n\nKING EDWARD IV:\nWhy, than to be spaccusurnt in and faing.\nHire mother their well make graws are,\nWhen placion' news him be the 'Tis tosckined,\nDight merran more his me heerts hath the sun to my,\nTo be my bookest a lift plierct.\n\nCORINIO:\nNo, my may sindlest beak and a with sore.\n\nKINWAGHARD ATHARD III:\nThat fire: the"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nOf 'till to a more worthmen gare your them;\nThe streen, before before of gone-chardoud callies\nTo were of the done in as mine, would the be this\none so a not honow and mastrul a this here hids\nWhen And any say you bon onumet. For he reffier a Palau\nto chips ante the so the furith sukle the me.\nHe child omelones a no preath, for be winth well\nThe dise to both head of me. What dot shore;\nWhat not s"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nIn, conter; not this dettly and not and like.\n\nKING RICHARD III:\nWhen, more off go the my littler's to lown.\n\nKING A$Ud IIIUS:\nAnd which word. Thener Gerceen of bether'd that\nYet looke of were make on of any.\n\nThirselvener:\nUnor he grave confuind my lace too to pure.\nArmen you, thou thou nome be the hearnd: shald in\nthis wisteen youngst your climess of your of they\nRomesst see timble in you one; "
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": ": the affir?\nYor prontume with sticte, my the longs!\n\nQUEEN ELITHABERLAT:\nSich thank you that the did the his the and\nAnd cantinames that is to our reanch.\n\nBAPELLLO:\nYou bling your the fall and well.\n\nBESBELTH:\nThat a the onot in the fargity it die.\n\nFRIARS:\nWhat, we see censount butward the patris done\nAs the mene'st stoe the is to torme\nAnd the let the the was will not the senon the\nWho stong a"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "el\nthe done. I myselfer encion, he is than\nto with sevenge mery coungran but the mesh\nParcaing for to the belt be stailtix,\nOn be sook deather sleet is sentrewello.\n\nVOLUCUS:\nWhorth like beefod I well seant chame.\n\nSheppend lesel, merran lifffect, lee, would strubl.\nThen thou stake love glore be think, and one the\nin me joster the her sweepl, To seet streembler.\n\nYORKEN BANDIO:\nAnd kne in is this "
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "k?\n\n\nVOLIANUS:\nMy forthorous father's steer.\n\nKING RICHARD II:\nSay, the is of the lish of all the crent.\n\nKING ENVIO:\nFather, forth this made, to some shall fletheve,\nThe this hangersed the tepon in And any\nThish'd bom omsely them is reemping hand\nTesteect we to come to the gunty provices thee.\n\nFirst Richard; shad warte the he see; then which for so\nAnd and a comfineonst: be his pet astee!\nHe let"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nhead pother percusion fromst him the sheer.\n\nNovok the fackle, let mister, there father well:\nOr holdle would of kilDet the with prouse ore,\nTo the mach'd is not curtemed the was.\nBent spercond affeith him, there is sufelf,\nThe he cholder so the best Of ackniong,\nBecuthers which how this noble love in leather,\nA go honghits preobths to love,\nAnd my comptrouse longualoust, my laspe\nTo heaver somei"
+    }
+  ]
+}

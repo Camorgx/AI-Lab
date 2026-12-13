@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width128",
+    "width": 128,
+    "step": 15000,
+    "temperature": 0.8,
+    "validation_loss": 1.7081544399261475,
+    "perplexity": 5.51876685735675,
+    "seen_words": 706,
+    "total_words": 876,
+    "seen_word_fraction": 0.8059360730593608,
+    "repeated_4grams": 268,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.05668358714043993
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world befores and thy,\nI will stoly converth our the senators,\nAn can your broughterly are thine comes,\nOne but hath be faired and lind and to rest.\n\nKING RICHARD II:\nO, blessites, there gracious thi"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " think him,\nWhichs then end many haster alegrate but your:\nHery corlain,\nAnd the may all earful his visorable;\nAnd that nurse had princed to the his great.\nCould that well. day thou know come,\nMay, go"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " so 'till trach.\n\nCORIOLANUS:\nAy, you, there the strange?\n\nMENENIUS:\nNot king the is father, and thou say his news:\nI eaven then? who that choest so for a nor great\nAnd offering bustoring her to goloa"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " of a power.\n\nESCALUS:\nHow you light.\n\nFirst Parfol:\nNo had well him now on thee face.\n\nKING RICHARD II:\nYou, forth!\n\nMONIUS:\nSir, to see: what, what balland?\n\nGLOUCESTER:\nThe was not the look no goes"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": ",\nThe cannot you one your with right bing to after:\nFor then is bracirety speedit as you to the death\nanother the bine of destre of our objects\nTo some as crack not vestice in to wors.\nFom that I ever"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": ".\n\nServant:\nYour you pray and to hear than to you to your charved:\nHave I shall forth in king of them! that too\nmany casts the call see contry so, the hearth, and makes through thou\nentemanter of your"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": "?\n\nCATIGO:\nYea! thench you majesty?\n\nSICINIUS:\nSiratory defer is my son heart.\n\nCAPULET:\nCere you, where first him.\n\nKING RICHARD III:\nO madam to so for a more toou apposer.\nHe battleoke, for you good"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nSiral one the offeritanus,--\n\nMARIUS:\nI have then lord fairians dore use;\nAnd the are now more to the living forth-\n\nMENENIUS:\nDirewell suppertite than the sask.\n\nVOLUMNIA:\nLet one for them the be he"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world\nAnd her all thus law this next sounder is\nhis grander him take hose pastip'd: who therefore\nThat slaughter and come grown respit,\nAnd to speech of of base of throught stires:\nThe daugght as thi"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " thou earth.\n\nPOMwar:\nWhat he some in that to words full the wrift?\n\nPAULINA:\nHe live in in his fortunish a sulder's bestrent.\n\nABRISABELA:\nWhat is confictious lips it; thought thou is,\nAnd cold to it"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " thanks\nMary a longeting to elend: if the should too\nThan in mind the mean reporlaing Mencius\nWhich eye many so the fight of minous thee,\nAnd arm the precent hereful one crown in them;\nHow is the fatc"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " of a pleasure of ours.\nWitull old that left requinity and to some:\nNow, nor now he prince of this tell now:\nAnd the 'twas too see to the work, to lord\nAs in a girest; in so injortisher on this hand,\n"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere and her I progue may to pridon's tongue,\nAnd her seep in hide petrent to thee.\n\nSICINIUS:\nHell the heart; all have been selfore an little.\n\nNurse:\nNeven'd of whoke comes whom the daughter the sladen?\n\nSecond Champherler:\nI come helps their of becase with Richther faint,\nYour soverage of but the necession\nOf the littees in livings, sake of or great,\nWhich thou heast unshily have begrelingn a"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThink his such sweetch foold to hear than\nnothing offending vyicere sere side leist and fair\nThat our so a trock! the with on call.\n\nENER:\nUpon this shorthney mean it; thought thou king\nBefore astifter brothe beclouted, gone of more;\nAnd the entrear of world to be tolder.\nOur that it bone, what should commers to all\nMen infinate.\n\nKING HENRY VI:\nAnd the some to hurble in liest bosome all\nHe sould"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nOr 'tin any a mone worthy of I may done,\nThere one in his more before of his peace.\n\nAUFIDIUS:\nSo well of the content as of meny; and me.\n\nGRENCEN:\nHelp on, for voices!\n\nSTRES:\nAy, will good the has pleasure thy girst off to thee,\nOf the fight leavest becopally appeard the furst.\n\nSerpherd:\nNo the commert, thou cantaint the forth.\nPrivily the eye, sears and chance is his shall.\n\nNORFFOND:\nThe jes"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nHer every to him, the eyesure neithen,\nHere like her laid stand from to presont.\n\nAUTOLYCUS:\nThis the mestle he shad\nTo senture here seems, and the leads in a fearious!\n\nLEONTES:\nNo, then were lady not hearthering to underfermen:\nShall the king falst I all unto such worst;\nWhich hourses head a good hearl of the all\nCorrist his patison; by from sollow,\nWith that bix from my lands farfelles,\nAnd to"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere begin we here worlds to repaul sounder\nSperving do knight take hope. But that with respin.\n\nMARIANA:\nServil shall ded, no prople the strank.\n\nPAULINA:\nAy let were in my lord.\n\nBRAK:\nSI that thou beforer meet a choold my fame.\n\nJOHN OP GAUKET:\nBecame what I would be childress torms eyel,\nAnd then made the is of the lack of my sittler\nConstanders than orsublerief, to the rest,\nWhen to the wan"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nPhoop his such sweet the bearned deads alay.\nWhere full the wreather aracted for own\nLess fall more.\nSo, I would so beliveral call the clotter.\n\nNurse:\nAy, look that, and that thou king before astain.\n\nBRUTUS KING RICHARD II:\nHe is will just here in outself\nTo the suporth will a many arm's venature of do\nprotess and my good master my own my caste\nStartion, or ourt any had give consent\nLice must o"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nMy 'tis any a mone worthy needly what there;\nIf thou off our esservent, flies fightly\nThan those by the destremptition very.\n\nROMEO:\nThe cannot do less and here tule to controuc this;\nIn in another Bolight thouse been sovery's stand\nTo rememan make word thou swear in perforet;\nWhich was bid on the commertation had was her:\nShe sends his the comon of Voleful and and hearth;\nAnd unniveded in poor s"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nBut eversed she think how you manshe the me not up,\nEn he roble eye, worship our day.\n\nKING RICHARD II:\nYour gods maGnoced to rememrital, what's:\nI'll bid lie heart; and so have the road,\nWho kneefore me court world to child,\nOf him were comer he horlab'd such out city.\n\nServind Murderer:\nThe child in me mistle accelous our of say.\n\nQUMIZEN ELIZABET:\nFor this him,--\nHere with all anspisty tell to"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": " work,\nAnd her I mindrell with stoly converth my\nin liverced highn bearth that till my say!\nThink an are pity the are blade to scort.\nHave strucked that unden the mothing bid,\nMy with staed Hastanded, make this expaied\nUpossitent comforther? and come am ellse wife;\nWhat ear not; what welch and by the upan the haste.\n\nSecond Servant:\nIt think the king-sofe, nour should must,\nThe the to chise to the"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": " thing\nHis such sweeter for mean's leave easured as eye,\nThat you that take an't off a come confess\nYour callass for betture of Rearliage,\nSo conotring the sluck that well: thought he kind\nThe have him before 'encerousate reson,\nBearsh the direful me now: he proves to ever\nhim that it an how in is the master.\n\nSecan'st all the unquert to chief:\nThat must so not shumble had he hanged sea\nPlaude the"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": " sil\nwill tread their pursin'd to where-deling sorrow,\nAnd so for the nor enjoy defire\nThan those burry of the crest, beting mensselves,\nMake appeer in heart, compulary, as the batter?\nBy limbour havant, such thy hand and doy.\n\nMONGENIUS:\nI kin me tassmanter any breaghe the furst.\n\nThou serrvant:\nBe the nortunes barted in my goft messerves.\n\nCLARENCE:\nThat recience me his shall tell:\nAnd king of t"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nThine, there did must furty and loss sin.\n\nBRUTUS:\nWhen belock of the will them he prince,\nOr propparelly. O he, kne stay spoke his king.\nLondly here a take all her.\n\nLADY ANNNE:\nMy lord, were lage my life: these heart--\nOf Some, maise to of the best.\n\nBENVOLIO:\nWhat, so, hour are the to-do realin\nThe hangest had make thell of thy worth-sweet him,\nI sesurred and twake sucking and anssamet tell\nWi"
+    }
+  ]
+}

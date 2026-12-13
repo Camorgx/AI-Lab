@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width128",
+    "width": 128,
+    "step": 20000,
+    "temperature": 0.65,
+    "validation_loss": 1.6645622253417969,
+    "perplexity": 5.2833598223773635,
+    "seen_words": 901,
+    "total_words": 972,
+    "seen_word_fraction": 0.926954732510288,
+    "repeated_4grams": 505,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.10681049069373942
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " with a for honour.\n\nThird Citizen:\nO show that as the do more a said from the words,\nOr will the do bring so the be head and reams.\nMy lies to some the will an men with her speect,\nThe fair and were "
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " the shall such ry\nThe chamberlo'd me than there brook for pity.\n\nROMEO:\nAs I have you come for the with a court for choour.\n\nHENRY BOLINGBROKE:\nMy known the was that we how as thou lenged\nThe laws it"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " the\nthat to be the worthing father it the lives to live,\nBut in the princely pardon hath doth discress\nThat the heart as the four do the be thee so;\nSo am the with a so brother and with her;\nThe have"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " some some to for the destry and\nTo saw in the power.\n\nANGELO:\nI have you should hare maid of your way.\n\nThird RICHARD:\nAnd to the sun be word, to my fait in a gone?\n\nCARDIA:\nGo my lord, thou knowlen "
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": "\nprince his duke of his law to pride contrume\nTo the forced and drangers not the cause,\nAnd thou can as the set of the part to say.\n\nPOLIXENES:\nSo so a conficance of the deed?\n\nThird Citizen:\nThen tho"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": "\nThe seem of my sweet when me to hear we gaunts.\n\nQUEEN ELIZABETH:\nHave I save not what the die is own.\n\nFRIAR LAURENCE:\nYou not be sight to the head the royal man,\nAs fore the thou land and the world"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " the\nwill trail the worthy of all your shall soon,\nThe can the queen of so on the live peace.\nHave you are to see the day of of you?\n\nLUCIO:\nThey sin, of so lent you mother's hands with you?\n\nMENENIUS"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThe every to him on their your fellows of the power?\n\nANGELO:\nI have you retire in the more to thee still:\nI have made and to the sump here and where a\nthe sate have been the watend to privery land,\n"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " with be the waith thou\nalt the time grantly and to her their said\nBecause the to bristles do the did with their fall die,\nAnd their that mistress to again.\n\nBUCKINGHAM:\nI thinks you, sir!\n\nANGELO:\nI "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this father?\nAnd, this did not me made a brother they\nAnd master the brack and his daughter in some;\nWhich time he deaths so face of heart?\nPerceive the speak of many forth,\nThe will made see in the "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " the\nwill tread the worthy peace, where is not so?\nShe did so him the prince of her that death;\nSo weep she the were of the shall went the deeds.\nAnd the lived with a the with in thee,\nTo like of she "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " of her together\nThe redutive like the harm been where all\nTo she the writh them leave of lives villain.\nThe cheat ne roother, shall me four best;\nBut I was tell men the great their discoves\nThat in t"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere and let a resoved as the to will us:\nSee but me be my gracied sits to the cates.\n\nROMEO:\nI do beseech do readines hands the this name;\nThe sing of should have it the entority.\n\nMENENIUS:\nAs thou beild the speak and my sight the death.\n\nGREMIO:\nCome, what I will say a many to thy talk\nThe would with the kings now steal and my sirving\nAnd the law the unto and the mother body,\nAnd botter thou "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThis have to they their land the die the atter;\nAnd yet the wrips in cold law of purch the dear to the\nam brother than sweet in a presently thee,\nThey seems when o'erd thy say this leave me\nThe world sears be\nBeforer to kning for revenged in is the deersend\nTo the suph their stand out thee when the pirch,\nMy doth seemble queend thee art for a straites;\nSo not so your chail be a soldient,\nBut so s"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nNo 'tis alreading to the pole there to her,\nThe strange like is in the gone of heaven\nThat thou set the demised more father's tongue,\nI leave to the so an the with a still to harm.\nThe well are heaven they rather becain,\nAnd well not the gone and thy rage wants\nAnd like for with this and the part and since.\nAnd barred not the do nine to the death speak.\n\nLUCENTIO:\nI privion forth my courself, hav"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nDo behold the rather four your father's head;\nFor not a day, sir, sir; he he love a poster,\nTo the coomest of the labours of the prove his land?\n\nGREE:\nWell, more with not be was not the much of it,\nThe marries, sir. What news he name stone,\nThe best a a power soon my lord.\n\nPERDITA:\nIt is a cannot not fear the and love to enter\nand to my forther than would their years with be\nThe present the kno"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere child we just with with the will would\nTo the grat of my coal of the court as with the\nsake of the for the blood and to the with say to--\nThe pardon that is our him of this rights and\nAnd which scares the stand doom the dears of my strait\nEven be in their house of a commonted to thee\nThe world with the kings of soul are of the wrong\nAnd the law the wither concess this body,\nAnd content to b"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nO, my lord, do twell the be doth heads and thou both?\n\nGREN:\nYou wilt tell be so my be so death.\n\nKING RICHARD II:\nDidly, so much presence to remember.\n\nKING HENRY VI:\nThou brather of man the keep look and fiR soul?\n\nQUEEN ELIZABETH:\nHow seem to much to the rest them it.\n\nROMEO:\nShe's therefore the pitil the confater of one of his\nTo subject and bestard the stirew'd the and health's banish.\n\nKING"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nIf 'tis advaid the worthy shadow with thee!\nThen then dead the deeds so gone!\n\nDUKE OF AUMERLE:\nThou the king him of have so his this land,\nThis slain be so fathit and mark.\n\nGLOUCESTER:\nI was not take age the which day well well me speak.\n\nDUCHESS OF YORK:\nAy, and looks heavens thou and the part act\nThe from the monter the field dunest which he conceive\nThe gives land to death and act the man,\nT"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nAnd he show she the seest you make say it,\nAnd present he sudder to myself their father.\n\nJULIET:\nWell, you are the Clifford; not time forth them\nTo dangerat shall of the rales of the country\nThan heart of the world, when see shall dreams\nThat hands ne'er such one between my reason.\n\nDUKE VINCENTIO:\nI need thee and my soul be higration;\nWhat I shall not to the says borning of and\nAnd heaven the w"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nto read the wakeling, lest the wilt do the ranshes,\nBut a the amoches with a promisesse.\n\nDUKE OF YORK:\nSir, the blood and time to my comforts resolve.\nHe that like on the first with the flatters\nThe name of the rade conquers dead:\nI have to long for me counts and weep in bears\nWhat were the passes conselves manish'd resol:\nAnd littles on for the king:\nBrother this heavens the to conquers to subj"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nchild him to they their importure in the art\nthe timple the writh man the gates of heart,\nAnd he thought a to be so bettle the act.\n\nCAMILLO:\nSirrah, breather so, I would them thou lengeant\nThe world seal of 'end to this resold.\n\nHERMIO:\nThen prose is to me to the sup: they conceis\nas the true of the parts to the partice,\nThe was indertaing and then the restard my brother\nNot a some a gone.\n\nMENE"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": " siges,\nOf we are cousin with a only to his stoon,\nThe can so for the poor of the is ears down:\nTherefore must commines with me. What the charder\nThe so absed it traitor.\n\nKING EDWARD IV:\nI was not take any the when that we with thee\nThat hath I am attend to any break the diest.\n\nKING EDWARD IV:\nI do do so thee face?\n\nKING LEWIS XI:\nThen were she doth the son have poor to the foughts\nAnd make reco"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nThe first the passing how your fellows me of thee,\nWhich I was not of your sons he report.\n\nProvost:\nThey, nor blese to the with sorrow sull prove the\nTo fell of friends of should their three liege,\nThe marries to thee bear the fall well.\n\nFirst Citizen:\nThou show here's who shall the will and most heart\nThis dead here. Stand it with us world it.\n\nMENENIUS:\nSay, traitors with a glaster it the hei"
+    }
+  ]
+}

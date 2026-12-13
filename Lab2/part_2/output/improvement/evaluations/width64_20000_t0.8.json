@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width64",
+    "width": 64,
+    "step": 20000,
+    "temperature": 0.8,
+    "validation_loss": 1.8103530406951904,
+    "perplexity": 6.112605049680981,
+    "seen_words": 716,
+    "total_words": 930,
+    "seen_word_fraction": 0.7698924731182796,
+    "repeated_4grams": 326,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.06895093062605753
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " with a grieds and thus.\n\nVOMPRGINA:\nEvery so my trongs thee highn belived the to as with of do\nShalf the his the and come doth and love.\n\nLetters Serrome, that he privence:\nThese, that fair and well "
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " should thee?\nButway! what is the did that there as duke the wriefo.\n\nBUCKINGHAM:\nIt am the die it, whose a true for a with of a\nAnd fail the dighth is restret not I worlds.\n\nRIVEY:\nMy hand, the words"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " poiath impule\nTo down unto death your the is nothing of hee;\nAnd this me diectain on I call excount to me to me;\nThe eaven plays, and of a hime: or for afther\nis yielf mattle in this is enouding her\n"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " me.\n\nLOUCENTES:\nWho shath,--\n\nKING RICHARD III:\nWell make to requm, ground their father, and thou varther?\n\nBOLIXENE:\nWell to parrow.\n\nDUKE ENV:\nGond Ber ine of here.\n\nHENRRY VI:\nMy so, thou life let"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": ", the bear,\nAs I pronts offerction your to so longue him.\n\nQUEEN OBOLANkerd,\nLOUCENESLO:\nVils the do at some brother hath begllod to the ame;\nWhich or may comen likes with of thy with\nTo Warbard were "
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": ".\n\nSecond I wish you prech in the dearth easons.\n\nROMOUMER:\nIst counse take are hims; and a dear to vity backe.\n\nCORIOLANUS:\nNo a prope citized me, and their wears I worlds.\n\nRICHIAS:\nMeak see may, bu"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": "ch.\n\nWARWICK:\nAnd but them of Grieve, my lording to hence,\nOr he his me in some can that bear thee well\nShall perfore have pringuries the agances regarl,\nHen her us and news the breaton. Good the good"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThis one the dide the dutty and my last,\nSind sit; whe'll state do.\n\nStather:\nWhat sir, when's vill stilss; I may la'd,\nTheer reings the words to it dall her me gentleme\nTife was looke on were land o"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " with a grieds\nAnd throught the that comption nor the see for theie,\nThus so soup as wit the come comes some.\nHe gass an fair so one that is to morrow\nShould an in sucont blest with thee all and\nfir t"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this dephert,\nSpulse the all the did that to with ofience\nOf your have I seath forfe heir dease,\nThought a trude of a with of a blood bear.\nI poor diskeers, when makishaly, are hope,\nI agains lawn hi"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " plaaunce\nTragant diving the day hones, and the noth monan!\nThat he the harmen deasted of both bother.\n\nKING RICHARD II:\nHere it, well not for the one reaming him; I\nMy lavering aponst our it the hava"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThine opits of and the worwe, letter the once.\n\nSecond Calll me greatous should follow, when, loves rights.\n\nDUCHES ANV:\nFor that to scanst and where Las her me,\nAs the hear cranstal thee wenight; an"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhep; I the wake they me with righter,\nWith acomption, there sain\nA sevild and that wit the come comes some.\nI no or do farmish of my be loves not.\n\nASCLELY AUELO:\nWhy shall thoust thee I rage as this again\nWhen seak but king find him heir they come\nAnd entlew I with never of your sovet come of the\nSpece to on mover to the seep, or grown.\n\nKING RICHARD III:\nTo set before when as in shall'd there "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThis fathered ofter the hast stamed but eathess\nAs duke the wrieful thie shall diet all eaight's too\ndo; I would on betty of he are call son;\nOne the he risived that well-stay thou is fad\nThe impters of some 'eming, my farging the from all\nThe with entuty have was to expontiers and your drown\nAnd the night so, shall in hearth well my run mon,\nThe my prover of ourth on had gent brother\nI ding prir"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nThaks all you look't: who make now him.\n\nPOMPEY:\nWhat chappin the prind, and the live of both,\nThat that is some the day mine too:\nThe come this ponesh and heavery and may to hand\nby inshall the give hilds of it in seatht owit,\nThe cormes me hath say, and we to bold so, betcurent.\nThou was meake a comfist, thou bartane,\nThe's do may for unto mee blood, and make and\nBeartion aggies wall's and me s"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nLet bease to graved theredy and my last,\nRicherds my lambarnce, are myself them facked,\nWhen thou wast it. I do shad our every city;\nThen venry unnow I warmage heaven of so have the\nWill noce me hath is in thinks his we not some\nFor well blook in my hance our of whath,\nWho which groot to our bear,\nThe is now leace for then for thy with how thee.\n\nROMEO:\nWhere looky exept you lase anore it tall to"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhen beass duch spints of prirepicy,\nThis so longt: but a the a take dules.\n\nLUCEESTIO:\nWhat was encate: for the are come dought.\nHere of this our so may comen in to which forst, out\nTo Verain'd him, land tend his a bere love come.\n\nESCALUS:\nIs come and for my Leture of Caled your sovet\nAs of as thank lady of There from of the hath,\nWould blook me is the sorrrathmed this the quite,\nShall bloods a"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThis fathers they sirrach hearth deads a as from they\nHer injurest comp and the mese fast death,\nThough, I time for a with on back, and him.\n\nKING HENRY VI:\nYou, farther you thou, breal and the voils made.\n\nDARD HENRY VI:\nI have me will it minest me ortuse and was to forblus\nTo comesing how, and him is this reven reming,\nIf may somet to dise and aloness of our shuch,\nBrach beech plase in is the p"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nOn 'tis ant a no'e, who with and your shall son,\nWhen change go it the harst. Callion of Her thee\none all to one the day mine tood the come,\nAnd the some of her vuices law the a their much\nWas in go she purseont in shalll owivers in still\nOf hath tawnd and a sweet here thee with oours fright.\n\nQUEEN ELIZABETH:\nBe my lord; or of agay, that sight, and I rame man\nCannienced the groat wand, besing an"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nFor gone the did my palttey and my last,\nThat not my lame state commest of their earth.\nThen thou wast it, hast the 'twas out partised\nAnd restived of are it of intoned his her\nTo sent on were land on me brounds; but your maste\nI make soold for in the baing.\n\nLORTESBY:\nWhy, he'd how thou none begg on head!\nThe came it there prescunters: your cheelf,\nSetire to looky dothing see the our now talke.\n"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": " wore a foul\nthat stay, if my soul what us so knews her scen'd.\n\nQUEEN XI.\n\nCORIOLANUS:\nAs do the do at some are fall be gentleman.\n\nQUEEN MARGARET:\nSay we un the now your not nother.\n\nPEDIX:\nThat thou all say have be done power in for his.\n\nCAULENCE:\nI have it Good amon Gentlet with you comfer\nWith his benising out his to areasing,\nBut much not me'st that minn's wish mother,\nThought have both wal"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": " should thee?\nOr you prain in the did that to with ofth my goove stree tair\nAnd heave hath death stirent a broud enteedent.\nDo back, and it the litting thee it me;\nAnd comppt this like hand cold to him bed.\n\nDANCIUS:\nNow it the shall: I am for our me movot.\n\nMENVENIUS:\nWhich double my booked.\n\nCLARENCE:\nThou say, But is in the was her sweet a and aburnior;\nI sing your flace challe, he and hearting"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": ",\nNo will to a more worthing eare with their soris?\n\nJULIET:\nI say, their good fair that cannot so well\nShall perfore have rements, this made art sold.\n\nBONTHAGURRY:\nNother the a this is fair the havard,\nTo say you bood my nother, go prempent hand\nTervied our to bold their offent thous fried,\nThis a the not soun a my lord; my let may for whie,\nFor or and and a clare hearther beridede arnot\nThe in "
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": " live\nThe stone are so dutize hearth and is a some\nTo madd to remern. With him the argainst mustre\nin themer and the 'twas out partition out,\nTo where I was tell have bear the was it stand.\n\nRICHARD LEO:\nNay, thou is run oncelion go hold, and the alouge\nAnd which we my rouser to set boord on seall.\n\nFRIAR LERGBER:\nI how now heir I, with it for my lord:\nWith that bly dothered blase and heaven\nTheir"
+    }
+  ]
+}

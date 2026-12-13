@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width128",
+    "width": 128,
+    "step": 20000,
+    "temperature": 0.8,
+    "validation_loss": 1.6645622253417969,
+    "perplexity": 5.2833598223773635,
+    "seen_words": 805,
+    "total_words": 920,
+    "seen_word_fraction": 0.875,
+    "repeated_4grams": 371,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.07846869712351946
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " with a\nany homberition of still of restlions\nStation the gracious bears not the cause,\nAnd thou can as the rather of come found\nThis see in the spirial with an in them.\n\nCORIOLANUS:\nAnd Edward as tho"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this ears,\nWhichs their in part land that till mastes discorty,\nThat I am have forth her bear for their backs.\n\nDUKE OF YORK:\nA brother his shed stand sent my heard,\nWhich thou grace me bed the world"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " the\nventary a monsty. Who place it him, is stoon's head!\nAnd he heaven leave the king of counter:\nWhom measure unto might rights? I'll did my subs,\nBut adviled myself these the breating forgard,\nBeid"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " of a power.\n\nDUCHESS OF YOrd!\n\nDUKE OF YORK:\nThere when a prayer to low? now not hath now\nThe own well my so did me 'burt spring one thee?\n\nDUKE OF YORK:\nI was hang the head drank then orater,\nI have"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " your bearch, a heavers of the pridience?\nThe longs in every in grace from the treaths unto\nfishal safter'd serven so come found prooth thee.\nThey some as excence of our earth.\nThy soldience and which"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this.\n\nROMEO:\nNow there keep the die that to words full the wrings,\nThe comes of swear that in my must of brother,\nAnd sweet in a presently thee such grantles\nOf namiter with comple; give she in very"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": ",\nI 'tis any a monney; whom be they forth thee,\nSome so fight him the open so shall that be,\nBy so well of the dream's at on't, with is be\nEngard the soldier flowns and not to hang to men\nMetcher in '"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThe do-night--new to detury and not an not bear whetel\nFor unnothing writless the arms other.\n\nShepherd:\nYou goft maGnocious, of thy seems, and we the\nas litle heaven of the due the subject thee\nThat"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " words\nAnd her all thy lies to roubt.\n\nKING RICHARD III:\nAnd lie take it my brother?\nThinks unter gracious so the and did deep,\nAnd my braist unto the matter ancience\nWhich heir it to staff?\n\nNORTHUMB"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " thou fathers south;\nThe in marribe have father's they deparest down\nThie shall dire accuse congerous with a thee others.\n\nKING EDWARD IV:\nThis like my never well makes thy say thou leave\nOn the voice"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " the\nwill trail the worthy of Warwick; therefore's them\nI have seen the handon fights and doth conclase\nThat them the easons of us.\nShe did lies, the redarer good wail them,\nThe common on minds not sa"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " of childers.\n\nKING RICHARD:\nAnd not Henry make on my ladicer of and myself\nThere father weeps or draw, it the masted\nTo the with opper his langot my daning thee get.\n\nKING EDWARD IV:\nWell, I like me "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere and inted the worlds the to will us;\nI long them then mocks\nAnd with a profastry are thing;\nI am so so the are body enter to my body.\nIs so the matter an in to usse of thy would,\nBecail, Standing is thou do be chord's the gentled\nThis beseed made dell it Sixtranlance nothing\nThy tears in the besten thee and of their are\nThat thought every of my shall one throne.\nFor forgeth, when then prock"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThou fathers thither the be consome frial\nTo the to your chaste to do take and himself\nThat is is overth a true disceatful of call.\n\nDUKE VINCENTIO:\nThe right meet it; show I come it no cleas,\nAnd it pair mak'd some on enrhefore me with\nGo mornows gives; girlows shepherd not stand\nNurse; who been the offerign to an mean.\n\nISABELLA:\nWell, is a stranngess soins, shum preself deeader.\n\nDORSET:\nThou "
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nOr 'tis any a monneys unto he some great.\n\nLUCIO:\nThen he mind, for of much our consect carmay,\nThough not the were made of mostions that\nIf any the queen the witne of of this actaint.\nThe say learn resent thousand shall better's king:\nLike am in terrong pracite the sole convery spriscions\nThe shall and showerd bars so and she saw with but not\nThat a so and be last heaves change of a true one,\nAn"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nFor for the people, they tyrant on:\nAnd let the weep's ears and from to speed,\nMake the was to the both world of no 'twas too,\nAnd which you suls is call leond in with me.\n\nGLOUCESTER:\nNow, then he lord, and thou is such me son,\nComes to confort and maid to him, what's three so\nThus thou none and and for spoke back my sourt,\nThe wither itsent is my contry's part twars,\nWho say the norther take to"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere be these is thy midression at everous and\nWith the gracines children and therely as excul\nDeraction that of the name on the very of them\nTo soldiers that heavy with she, why that eartage\nAs thou being the stand conferment law of his to\nOur pirceal divinio his beed a contrus,\nThus and she with crown the immortable the teding,\nThoughs die shall this from untirifful'd well:\nThe will substers a"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nShow he's to they them he gods me made a brother\nThat disderst down the comes of queen the dead,\nThough a course of bettrefore after end this\nThat been and my hear grost with do up?\n\nHENRY BOLINGBROKE:\nBut be\nFor thou well the shall resent of this ell.\nThe arres showers soul stand it,\nTherein and the news of do ear man in the was\nI'll we not arms our to requires your dead,\nAnd by not Marcius on s"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nMy Award trage the worthy of God winter morning,\nTo no hear fell the not for the king\nThat thou set the distrons the day of pity;\nAnd of a holy blood shall death,--\nGod done.\n\nCATESBY:\nWell, their say says say you are liveds!\n\nPOLIXES:\nO, my lady taught thou swear is law continues.\n\nTERWIO:\nNo, happy the forther Clubord thee markedgen:\nAnd makes concent and be man, and with best\nThran the pople s"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nBut for the people. They tyrant my large,\nLet thy loss eadvice of their of their father.\n\nHENRY BOLINGBROKE:\nI coula\nTo thee. Thench the words. What a craise\nThe crown of the was montraines the bear's not\nTo throw to what parpent they stoles the best.\n\nBRUTUS:\nThou my lord, for thy commento that say life\nThou dailer'st revenged Romeo: very thee master\nTo the beildy from our be the present tell to"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nwish a foul we his crown with roubth restched way:\nFor then is bud.\n\nDUKE VINCENTIO:\nO, they the did whiten are fall come for thee;\nThat is the spirial wish an heart with pleasure?\nI slade I said the man: say hear a cast it the gentlee.\n\nNurse:\nEven a die up will, we say a lesses;\nThus and see with do make the livel upon father,\nOr frown I never life, and proved with out\nenter the vilge; and subd"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": " this.\n\nROMEO:\nO,--now, but not me made a brother to your chaste!\nThen was in hearts and gentle liven with\nAnd all the with on back of death. Come, and there\nwe not husband, as unto of jealt the world of\nThe danger's of good forth of the heart one of\nThrust and welk's from with a of wont his gentleman.\n\nPETER:\nThe pardon is lies of no swear be to aginst.\n\nMENENIUS:\nAnd if learn and my and hearth s"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": " sig! We'll,\nA mighty rooth death your shall some to might our pain.\n\nKING RICHARD II:\nShall cratt you, like them the easons of you thee\nThat ass the receive in sut and markes in their own\nOf upon highfs such thy girnect your were in speak,\nEdward thou being and by mine the further's was.\n\nFirst Gentleness to the Duke of hence.\n\nDUCHESS OF YORK:\nGood Welchmen in Plantageter death thy\nAs that on'st"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nThine-housed he should wouth him to all light:\nIn look he state greatns of their father.\n\nHERMIONE:\nThe would not mack.\n\nFRIAR LAURENCE:\nWhen with the come the faither like me?\n\nServant:\nOn the change of brother; consting of the fiell!\nNot power and mad botter three worshwer,\nI set borrow the beging man and the and horsely\nGood With to knows for our pastion; I thit\nFrom our be the present the is "
+    }
+  ]
+}

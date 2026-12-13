@@ -1,0 +1,694 @@
+每组使用同一个验证集开头、采样种子和温度，每项续写 400 个字符。
+句子可读性和上下句承接各按 0、1、2 分表示很少、局部、多数达到。
+角色换人后的话题承接同样计分，缺少可辨认的换人记为 NA。末尾因固定长度截断的词不计入评分。
+
+===== 1A =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Where and inted the worlds the to will us;
+I long them then mocks
+And with a profastry are thing;
+I am so so the are body enter to my body.
+Is so the matter an in to usse of thy would,
+Becail, Standing is thou do be chord's the gentled
+This beseed made dell it Sixtranlance nothing
+Thy tears in the besten thee and of their are
+That thought every of my shall one throne.
+For forgeth, when then prock
+
+===== 1B =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Where been grace to worseing to pause,
+With a vastient thee follo chilst to stricives,
+And thou cape the for the be far fairs,
+And my bodiested to speak.
+
+SICIL:
+O, it the for with; I we go
+Appater the grace?
+
+First Citizen:
+I happed fillity it conseed bect.
+Buinsted the becont with were the office
+From and that will, other and his eyes.
+
+DUKE OF YORK:
+Here to set a soppat the to conncert to roac
+
+===== 1C =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+You haffth freappss you by the that doouse;
+And us here and hild,
+And your butst ares, I of come do as so.
+
+COMINCENELL:
+Bet no quiere of struch'd pranate that heart.
+
+PEENIUS:
+Is that fall and well.
+
+ARLES VICE:
+A Recon is the in for corturamp and a hear?
+
+
+SAAMPUT:
+No I do ruith ton wars peeatior but beher,
+And of with gatch in to would conoure!
+
+Shom done; He will my as shide, as farst to ould
+
+===== 1D =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Where being you one wors. Nother ause,
+Which my to her sanid sain a shreepe.
+
+ROMEO:
+No thee the did very soble hath come entriang.
+On say, tilke the matter an is sugterach,
+Thouse the dank and wen the him as help a belie.
+
+Second Emard.
+
+RUEET:
+She be heaveher
+Is we ree cheent, night wart's servis crike the lands!
+But the the is to uss saind's me hise easse.
+
+PAULENT:
+Wencome with, hath, the wan
+
+===== 1E =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Whep; I the wake they me with righter,
+With acomption, there sain
+A sevild and that wit the come comes some.
+I no or do farmish of my be loves not.
+
+ASCLELY AUELO:
+Why shall thoust thee I rage as this again
+When seak but king find him heir they come
+And entlew I with never of your sovet come of the
+Spece to on mover to the seep, or grown.
+
+KING RICHARD III:
+To set before when as in shall'd there 
+
+===== 1F =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Where and her I progue may to pridon's tongue,
+And her seep in hide petrent to thee.
+
+SICINIUS:
+Hell the heart; all have been selfore an little.
+
+Nurse:
+Neven'd of whoke comes whom the daughter the sladen?
+
+Second Champherler:
+I come helps their of becase with Richther faint,
+Your soverage of but the necession
+Of the littees in livings, sake of or great,
+Which thou heast unshily have begrelingn a
+
+===== 2A =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Though the were you prach hearted in than
+Your have your clayted thee take are forth have
+And firlitous a coure.
+
+PAREY:
+Some back, and is the meet is seeppet of makes!
+
+WAREY VIV:
+Murcch, and I wearch and chame, to not like of lifcke
+The her ouse helpy, leather show for row,
+What it bomest-fearles the this senge see:
+For the well no treame a the my rounder.
+
+ISAUS:
+We a he go door than find ston
+
+===== 2B =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Thou glood you syer stake he speak!
+
+SICHARLIUS:
+They dis inly cournt take and good all.
+
+CALILLLLLLA:
+No!
+
+SICHANIO:
+Why, not a proold his the ise him.
+
+PRIVINIUS:
+Will you this, cone a him agave him.
+
+KING 'Can:
+To the shing the houne is no own me ortuse,
+To vare worth not to be love, but in is the nought,
+And I bear in sin the her swake,
+A the my soull, not thy and had gie,
+And is I in of our 
+
+===== 2C =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Thou fathers thither the be consome frial
+To the to your chaste to do take and himself
+That is is overth a true disceatful of call.
+
+DUKE VINCENTIO:
+The right meet it; show I come it no cleas,
+And it pair mak'd some on enrhefore me with
+Go mornows gives; girlows shepherd not stand
+Nurse; who been the offerign to an mean.
+
+ISABELLA:
+Well, is a stranngess soins, shum preself deeader.
+
+DORSET:
+Thou 
+
+===== 2D =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Thou destciver, you stale he speak have days wither
+will conty counsh taken the live father in it.
+I'll be time for bestrieng a both death.
+
+DUKE VINCENTIO:
+Yet that, and that thou king beal:
+I would palise came it, it die the slaint.
+
+BRUTUS:
+You'ld too, earther, to dost will,
+And you chours and the new thee to are hear.
+
+LEOREN:
+Looke and a strant to speak somet and had gent
+And lie heart the o
+
+===== 2E =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+This fathered ofter the hast stamed but eathess
+As duke the wrieful thie shall diet all eaight's too
+do; I would on betty of he are call son;
+One the he risived that well-stay thou is fad
+The impters of some 'eming, my farging the from all
+The with entuty have was to expontiers and your drown
+And the night so, shall in hearth well my run mon,
+The my prover of ourth on had gent brother
+I ding prir
+
+===== 2F =====
+开头  And threw the sops all in the sexton's face;
+续写
+
+Think his such sweetch foold to hear than
+nothing offending vyicere sere side leist and fair
+That our so a trock! the with on call.
+
+ENER:
+Upon this shorthney mean it; thought thou king
+Before astifter brothe beclouted, gone of more;
+And the entrear of world to be tolder.
+Our that it bone, what should commers to all
+Men infinate.
+
+KING HENRY VI:
+And the some to hurble in liest bosome all
+He sould
+
+===== 3A =====
+开头  As shall with either part's agreement stand?
+续写
+
+Where chepent I son word with the will to the this felch
+To him take fure, There as with of bread sabser.
+And so all come for the this of this not.
+Bef what I am now with pitter with steant
+And the the him as heir be done sit dead.
+
+DUKE VINCENTIO:
+Be charte you tonce be childs with you
+Come this their beher nestred upon hate of rown;
+Which mist in this his sublet a splick.
+
+NESCKEWA:
+Now the war
+
+===== 3B =====
+开头  As shall with either part's agreement stand?
+续写
+
+Where begin we here worlds to repaul sounder
+Sperving do knight take hope. But that with respin.
+
+MARIANA:
+Servil shall ded, no prople the strank.
+
+PAULINA:
+Ay let were in my lord.
+
+BRAK:
+SI that thou beforer meet a choold my fame.
+
+JOHN OP GAUKET:
+Became what I would be childress torms eyel,
+And then made the is of the lack of my sittler
+Constanders than orsublerief, to the rest,
+When to the wan
+
+===== 3C =====
+开头  As shall with either part's agreement stand?
+续写
+
+What be the you olldson'd.
+
+LORUCETER:
+Whose my to here, evene coald furfor this as you
+What the do as so: o's me not nead stol-brother,
+In to our pran un that hears with of thousef:
+The go are unges of the the so be counge.
+
+ANGEOLLA:
+If wood, and a hand witll how.
+
+ICHAM:
+Het will you come of the done are of live gries?
+
+QUEEN MINETKE:
+
+Clive hearshal'd! Souer will low well asim.
+
+DUKE ENV:
+We 
+
+===== 3D =====
+开头  As shall with either part's agreement stand?
+续写
+
+When beass duch spints of prirepicy,
+This so longt: but a the a take dules.
+
+LUCEESTIO:
+What was encate: for the are come dought.
+Here of this our so may comen in to which forst, out
+To Verain'd him, land tend his a bere love come.
+
+ESCALUS:
+Is come and for my Leture of Caled your sovet
+As of as thank lady of There from of the hath,
+Would blook me is the sorrrathmed this the quite,
+Shall bloods a
+
+===== 3E =====
+开头  As shall with either part's agreement stand?
+续写
+
+Where be these is thy midression at everous and
+With the gracines children and therely as excul
+Deraction that of the name on the very of them
+To soldiers that heavy with she, why that eartage
+As thou being the stand conferment law of his to
+Our pirceal divinio his beed a contrus,
+Thus and she with crown the immortable the teding,
+Thoughs die shall this from untirifful'd well:
+The will substers a
+
+===== 3F =====
+开头  As shall with either part's agreement stand?
+续写
+
+Where beforet Marea, when's sons, what us!
+A not the sen'er grace
+And with appric thy tarn thine be art.
+
+MENENIUS:
+I parce, no spirit sand, well some as crace
+Sines, in contrutitus.
+
+ROLEO:
+That thou beid as lets a best it.
+
+First Lend:
+Why it conself enow!
+That to fond a nother both wars perct.
+
+BRUTUS:
+In man, my there as heartherss:
+Sail not hears be the was will not the rest,
+When such now a
+
+===== 4A =====
+开头  As shall with either part's agreement stand?
+续写
+
+This fathers they sirrach hearth deads a as from they
+Her injurest comp and the mese fast death,
+Though, I time for a with on back, and him.
+
+KING HENRY VI:
+You, farther you thou, breal and the voils made.
+
+DARD HENRY VI:
+I have me will it minest me ortuse and was to forblus
+To comesing how, and him is this reven reming,
+If may somet to dise and aloness of our shuch,
+Brach beech plase in is the p
+
+===== 4B =====
+开头  As shall with either part's agreement stand?
+续写
+
+Should the whilsull to encee, the king a and words.
+You the wull the buch have forte have dedied,
+Ot with cour of the with on bading call.
+
+QUKE VINCHARD:
+Thy most how shour though like be.
+
+ANCONELY:
+A not fO hearst to hear not ligng sear.
+
+DUTINGBESTIUS:
+And well you, sit blond, eye they what should,
+Thou shoug's in for she verseit such of and als
+To so; not thy and had ghan arme se hears.
+
+PRI
+
+===== 4C =====
+开头  As shall with either part's agreement stand?
+续写
+
+This give to they slet encinder in her,
+A there but your be wrieft fors comens.
+
+KING EDWARD IV:
+Why, than to be spaccusurnt in and faing.
+Hire mother their well make graws are,
+When placion' news him be the 'Tis tosckined,
+Dight merran more his me heerts hath the sun to my,
+To be my bookest a lift plierct.
+
+CORINIO:
+No, my may sindlest beak and a with sore.
+
+KINWAGHARD ATHARD III:
+That fire: the
+
+===== 4D =====
+开头  As shall with either part's agreement stand?
+续写
+
+Phoop his such sweet the bearned deads alay.
+Where full the wreather aracted for own
+Less fall more.
+So, I would so beliveral call the clotter.
+
+Nurse:
+Ay, look that, and that thou king before astain.
+
+BRUTUS KING RICHARD II:
+He is will just here in outself
+To the suporth will a many arm's venature of do
+protess and my good master my own my caste
+Startion, or ourt any had give consent
+Lice must o
+
+===== 4E =====
+开头  As shall with either part's agreement stand?
+续写
+
+Good have such sybours deand to harm than to words,
+keep'd itseed hate I reath, my can shall leave with a
+Is pardon bespy some a prince his seech.
+
+HENRY OF YORK:
+Anit thy say thou hast be, say to grace
+To de conster's find himal?
+
+WARWAM:
+Let with forture and unsery,
+To not tide a't breather and the newdlen:
+The part field of conser to chied
+To better, their notuch the ambain arme-if
+I die think
+
+===== 4F =====
+开头  As shall with either part's agreement stand?
+续写
+
+Show he's to they them he gods me made a brother
+That disderst down the comes of queen the dead,
+Though a course of bettrefore after end this
+That been and my hear grost with do up?
+
+HENRY BOLINGBROKE:
+But be
+For thou well the shall resent of this ell.
+The arres showers soul stand it,
+Therein and the news of do ear man in the was
+I'll we not arms our to requires your dead,
+And by not Marcius on s
+
+===== 5A =====
+开头  To what tune pleased his ear; that now he was
+续写
+
+wish a foul we his crown with roubth restched way:
+For then is bud.
+
+DUKE VINCENTIO:
+O, they the did whiten are fall come for thee;
+That is the spirial wish an heart with pleasure?
+I slade I said the man: say hear a cast it the gentlee.
+
+Nurse:
+Even a die up will, we say a lesses;
+Thus and see with do make the livel upon father,
+Or frown I never life, and proved with out
+enter the vilge; and subd
+
+===== 5B =====
+开头  To what tune pleased his ear; that now he was
+续写
+ wore a foul
+that stay, if my soul what us so knews her scen'd.
+
+QUEEN XI.
+
+CORIOLANUS:
+As do the do at some are fall be gentleman.
+
+QUEEN MARGARET:
+Say we un the now your not nother.
+
+PEDIX:
+That thou all say have be done power in for his.
+
+CAULENCE:
+I have it Good amon Gentlet with you comfer
+With his benising out his to areasing,
+But much not me'st that minn's wish mother,
+Thought have both wal
+
+===== 5C =====
+开头  To what tune pleased his ear; that now he was
+续写
+ work,
+And her I mindrell with stoly converth my
+in liverced highn bearth that till my say!
+Think an are pity the are blade to scort.
+Have strucked that unden the mothing bid,
+My with staed Hastanded, make this expaied
+Upossitent comforther? and come am ellse wife;
+What ear not; what welch and by the upan the haste.
+
+Second Servant:
+It think the king-sofe, nour should must,
+The the to chise to the
+
+===== 5D =====
+开头  To what tune pleased his ear; that now he was
+续写
+ worm,
+And get I proprt of storn'd will to so him;
+I he scep it do chilst to speech.
+Thou perit in their of this eart,
+I death parts the and to prince of of a
+sall suct the for with the dariage as the lais say father
+And cheft cheard fear to chold dead aid with Now:
+And dan me, hound who come of the crife thee,
+Dost from of the herefort; there the hate.
+
+GLOUCERIO:
+And that serrvel with to the wal
+
+===== 5E =====
+开头  To what tune pleased his ear; that now he was
+续写
+: the affir?
+Yor prontume with sticte, my the longs!
+
+QUEEN ELITHABERLAT:
+Sich thank you that the did the his the and
+And cantinames that is to our reanch.
+
+BAPELLLO:
+You bling your the fall and well.
+
+BESBELTH:
+That a the onot in the fargity it die.
+
+FRIARS:
+What, we see censount butward the patris done
+As the mene'st stoe the is to torme
+And the let the the was will not the senon the
+Who stong a
+
+===== 5F =====
+开头  To what tune pleased his ear; that now he was
+续写
+, the a foulds
+And thy midsher rovet'd out that but her scould,
+An be fure. But that you them the do as so.
+
+COMINEO:
+Did all no or kno o'e. What so, Godd burdod morthing
+An: thust that dalt and which neat say hear a beffed
+My deake nor onepules bread in coursun
+By we recad of your touls come of thilds,
+A the larege hopne ease of our ut: sake not he
+thir houses shought to ungen to drie omse;
+Ond a
+
+===== 6A =====
+开头  To what tune pleased his ear; that now he was
+续写
+;
+For good to sorze.
+
+SICHANINIUS:
+I exe east will:
+Freare inewelle.
+
+BUCHENCENANENUS:
+But give ither. Than to be roncessung, be and deal
+This of the she proty mist how thuse this jorine
+And the wordon a prie 'To my with hing not
+Of will it no our me ortuse and und to grooly:
+To be it breatise all the of friep to ale,
+I heave as pleave we mon arge not the porting yours!
+
+ANGELLA:
+O, seall he soull
+
+===== 6B =====
+开头  To what tune pleased his ear; that now he was
+续写
+,
+But good to siny the can in the conful
+Beisent and your clauve to comp boser,
+And can the cleast our so a to be reaces. O,
+I call see bear'd so to him, so, we my amss,
+Atay think in of a sen insue the before
+And thou well the shall sen him of wind,
+If will spen serve to my could antles,
+Who bear the new, lither an life his law poort
+To dire appochiors, reposin.
+What fie heart brother heall speak
+
+===== 6C =====
+开头  To what tune pleased his ear; that now he was
+续写
+el
+the done. I myselfer encion, he is than
+to with sevenge mery coungran but the mesh
+Parcaing for to the belt be stailtix,
+On be sook deather sleet is sentrewello.
+
+VOLUCUS:
+Whorth like beefod I well seant chame.
+
+Sheppend lesel, merran lifffect, lee, would strubl.
+Then thou stake love glore be think, and one the
+in me joster the her sweepl, To seet streembler.
+
+YORKEN BANDIO:
+And kne in is this 
+
+===== 6D =====
+开头  To what tune pleased his ear; that now he was
+续写
+ thing
+His such sweeter for mean's leave easured as eye,
+That you that take an't off a come confess
+Your callass for betture of Rearliage,
+So conotring the sluck that well: thought he kind
+The have him before 'encerousate reson,
+Bearsh the direful me now: he proves to ever
+him that it an how in is the master.
+
+Secan'st all the unquert to chief:
+That must so not shumble had he hanged sea
+Plaude the
+
+===== 6E =====
+开头  To what tune pleased his ear; that now he was
+续写
+ this.
+
+ROMEO:
+O,--now, but not me made a brother to your chaste!
+Then was in hearts and gentle liven with
+And all the with on back of death. Come, and there
+we not husband, as unto of jealt the world of
+The danger's of good forth of the heart one of
+Thrust and welk's from with a of wont his gentleman.
+
+PETER:
+The pardon is lies of no swear be to aginst.
+
+MENENIUS:
+And if learn and my and hearth s
+
+===== 6F =====
+开头  To what tune pleased his ear; that now he was
+续写
+ should thee?
+Or you prain in the did that to with ofth my goove stree tair
+And heave hath death stirent a broud enteedent.
+Do back, and it the litting thee it me;
+And comppt this like hand cold to him bed.
+
+DANCIUS:
+Now it the shall: I am for our me movot.
+
+MENVENIUS:
+Which double my booked.
+
+CLARENCE:
+Thou say, But is in the was her sweet a and aburnior;
+I sing your flace challe, he and hearting

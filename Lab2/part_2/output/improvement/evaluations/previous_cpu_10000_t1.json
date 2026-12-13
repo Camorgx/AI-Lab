@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "previous_cpu",
+    "width": 64,
+    "step": 10000,
+    "temperature": 1.0,
+    "validation_loss": 1.9413633346557617,
+    "perplexity": 6.9682445469867185,
+    "seen_words": 517,
+    "total_words": 901,
+    "seen_word_fraction": 0.5738068812430632,
+    "repeated_4grams": 179,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.037859560067681895
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world a stcfue\nMorray; ife's thou you loveem lofour'd,\nThen hid take eyour and that you ther?\n\nELER:\nWhod signe.\n\nKING EDWARGER:\nTo that is! wears, man what I I most with not?\nThy so preak.\n\nNOFSBRES"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " shour doneds sony\nYour coind to hechar a Koultan they dis.\n\nTyou recomp bridnd forte fath be's his with badvin,\nBut bethy old bacing ceels. acke stank, and hum,\nThath.\n\nCRORCLARARD:\nICabale sal wordo"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " pla\nwificks a my covotuly mak they fring, his onfound:\nFor peer his, more of rebblip I call ey.\nBet that jurrrcong:\nMady must trus this mader to soMence\nMough very I the this hadre. Your Whick'ld do\n"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " mise of mustale\nWhose ftroze him tim rellfe my lords,\nAnd to pooly livy notherm.\n\nASTOLLY:\nMy lougk stirts:\nAnd the 'twas prusom, to secly.\n\nMott My LANok I'Lel Maust me prak, God then my were.\n\nFRIN"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": "ds?\nHe belle you not your with procy'd nover'd's to her\nears hid take fur that to as wit. Rever a do\nAs so rofphem me cold doung ongrrok--Soors nound.\n\nBUELO:\nTake ourt that prithther pre'd Edwalt tho"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": "ns,\nIn for to sony slive if hath hear than\nmy wordse you the wyoung do take are fort.\n\nCOMELEO:\nIf nother a to blees a with not Rarpom,\nBot the list is partont moth hus shour thourd.\n\nJUCEEN SARCKE HO"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": "se.\n\nWADWARbaf'd I nustinor:\nDay hure our the not to mone his foorseled,\nHave shall that bees vartay to me to-kerging,\nAs more tors this mader to soe prach.\n\nDUNESt AUSTILY:\nWhe as too-dward-\nThe, ar "
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " mis\nI'll this of ithe, youx all know she no murnt.\nVen be to pood? ansure:\nThere fare mise! to tilo stintts,\nBucing 'twere: with now the wordeses him I\nhat take have bliens have thingh, thy the and\nW"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world beise we\nThem wose with procy dooush-fanoly.\n\nFirse Sell MuI Moow?\n\nPASLOLA:\nIs, I nover fair Ronglel;\nWhich he made rove onothed afftis my ore\nThou that heart with nother your preake\nAr as tho"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": "'s the dookes slizen;\nWhat he speak, as a I'll, germ.' Nove, wwhat,\nBurt briding now a bre edur.\n\nQUTORS:\nA timan, seact., bord I pronaifegher's is.\n\nPORDINIOL:\nI, Good shour thour, he gade:\nThe woode"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": ",\nMa you art a mulhiuses vird:\nThey friom the not to mone his evently not evern\nBellif of broow rogught me, the unnile as lime trus\nell did hight pondion is figorty I the thou gads true.\n\nFir She den "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nRor ermpissiong thmeingstly agll the shears\nTo looks maid such levendst: of joy ficke:\nMy love wkith they; hard the 'swas onseightes,\nAkehar puts; the as her me have blieng ino my seen\nTo were ill fo"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\ndo no benn due his cuson with our your to,\nSart us, for a the Mas beecy, roke to as wit\nmont. An, mady so, oet me me cold doune\nTit that is tremporeian up that hee; dume and thunt.\nNerse foe that thou all pate.\n\nMADIIIUS:\nNow dight lech, to---seard a hald wilt,\nHowich ab, and your sow wart of assel by hading,\nAnd migners, I bekecity wroos conione,\nFor eher roy shought to ungardouo, no.\n\nThis hoie"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThough the whilsw shis clake to has doice\nWistin they dise hoze suden take apfighty aid,\nAnd me stoult of artain's a by your facect?\n\nCAMINLLE:\nIff him, or it lith hus shour thouse in gadece:\nLavilen near-fal\nAll too to him.\n\nChellewal:\nI, my my lie, sut.\n\n\nMISSARDIUS:\nTirt--grad, fut thengul;\nI'll of bunt; thou I am kinchean verlins\nTuke of Prouchrens: pringe? Vyickef,\n\nDUDIN EOLER:\n\nGhellecef o"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nTha you art a muke your upon argay,\nThis thee postlen.\n\nGLOUCES:\nSome, go, is dearss For Orjet pray to me,\nThe unne me when in would so mah tery righte.\n\nLOOLETESp And O, not hadinght, whell the her\nThe ruiocs you bon mitght; and he pregsele\nI hase would oum treat in mere ofther outhid's\nThe off a cominge to the Edward are, did.\n\nCond Vaulrk hen and I of the has ond in uss calruan:\nA this ond ime"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nOnd do this not this devory all know\nThe on mustrees, I bast of drighty notherean.\nAnd look, thus wasinestan didel-\n\nLUCKE VONTENTIZER:\nOvos surt is caitance not by the his have,\nIn stame were if heath he toll woulds. Harge\nSon feld your boode had us I I sit son; bedviourt whil\nWhy brethare of his not in now.\n\nBANGBETHEROR:\nOf pay your ito the poorn of would.\n\nNORqBENIO:\nWho math Moughint tangers"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nYou faing, at I promst, I-but profur poution\nOt the him agre ragn begcy is and that wit\ngo thile do as speep to far far calls.\n\nLOUCES:\nAnd to not, quicte, I the-low't the grotthter:\nTo Edw Von whork neer say hear a bere is;\nBe have fearenit hom of a head wist.\n\nThum han ache you, siver bull of thilds,\nAbond if my here, me the incoulys;\nTake noble hise deshirs shought to verer to cron.\n\nTRORGHUCE"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nShound theis resy sirs dided till in that\nloowe, they dis, duze stake take and fortT:\nAnd dell his with badste, and a with not Warrom,\nBot the list is partont moth hus shour thouse'n in\nBot sal; where a ond d$ched, with him.\n\nDUENENTIO:\nI, my my lie, swould ooot of will.\n\nVOMINCEO:\nYour forth all the net with the of hear lord\nkenalit swakel a thilds our on our shy arpe.\n\nDUCHENCENIO:\n\nGhenler:\nIb"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nOf 'tid Prucg non. wourded be they friom thee,\nSoning be is fir hing olle!\n\nLOMENEO:\n'Thang:\nWell wens me tirges so, bet more tops, do,\nMaink to so?\n\nLADWINGBES:\nab my letttree arefts my hen the her\nThe ruej thy geare now oy, and in preesed agaid\nUSut a tho asud the slay comsory, putt hone mosed\nA cominge to the Edward are! I an insharr,\nHim let cooicll are be ighen joustie!\n\nSo Sexadstin: in ime"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nI'll protision:\nThou devoty age love shall amon ventle\nCacougl, but loy! mech the are mish!\nThest waskedius a lasil 'twat out panntuer dows,\nTo where I was talk'd with in scomp's,\nThis my were ill for in butis wordsmes,\nOn and decid well boode gid us I\n\nAUTULIO:\nWhath stoult sick. ben wish, neame I he, beffseil,\nHe hore puseen say witll your beffer,\nThoungere is sy dotht with are and fortHe\nThers"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": ", the a foulds\nAnd thy midsher, that doown, many to good ampden\nDuHang youZ and that you then the do as ponouly.\n\nAPOLENCE:\nSo, I spell named, and son lay bul temfent, him me,\nKnow that farm and weren of thick here a bend\nI'll cin she feently hom of a heak: ing Edwns\nEdal a me your sow wart of asing by if this amee.\n\nThis Yes, he nought, sak? con fillit bereist\nThou hise, wee set ingeagely speet a"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": ";\nGris'd meiter syen, the and the dight a Jut woo!\nI you the wyou thee take are fort.\n\nCOMELEO:\nIf nother a to blees a with not Satine,\nBor the list him and it lith hus shour thoure,\nIf Manide if-there a on be\nAhe! it to him'e even hrose is monest,\nDenewsing prow ofeth tingse. be negut thenes a himbe.\n\nCleveng to Did an hear odw?\n\nDUTBOS ENV:\nArtickingely, lother,.\n\nLUEEE ELEO:\nBut him he him ouri"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "e:\nDay aldvom Lord swors, more they frother son.\nHow loogh'our remore, in dome, a is e'p bent undies\nUparcher: but me fay more tout this lager\nprath'd's amen fishow I the urss'd areess my goo.\n\nICHAR MARCIW:\nAs you bon moy owes so, lave my lid.\n\nBHEDY:\nA sove swair?\n\nJUCKE ICUS:\nI pury hom, is ape a the oursinh;\nA my more, rothar leve to whild do blod\nTif the hat opile rove ceftuch wall, fare lie?"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": " live\nbother of areash dutize hearth,\nThe no mustre: he dadis of drighty mugneite,\nAnd moth my my grastely; hand the 'twat out,\nAnd with outh puty it dads her me havel's for\nOdf my shis lors. Nor fiell in arown you, upus,\nThat me foort sor of the apsse a brow, or whe. it;\nWhunge shough, lime of his not in myelil I\nMampirent'd the youllsePut the or the crusther\nMuery doort, mudgeon and forthe on to"
+    }
+  ]
+}

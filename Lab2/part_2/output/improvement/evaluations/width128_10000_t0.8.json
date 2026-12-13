@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "series": "width128",
+    "width": 128,
+    "step": 10000,
+    "temperature": 0.8,
+    "validation_loss": 1.7786293029785156,
+    "perplexity": 5.921733950053784,
+    "seen_words": 725,
+    "total_words": 917,
+    "seen_word_fraction": 0.7906215921483097,
+    "repeated_4grams": 292,
+    "total_4grams": 4728,
+    "repeated_4gram_fraction": 0.06175972927241963
+  },
+  "validation_seed": 20261209,
+  "samples": [
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " world bear frears.\n\nWARWIK:\nSo that be to so my strake them heart\nAnd with and that with of eyer comes,\nOne by of shall cannot and my bock.\n\nSICINIUS:\nAy, we tell sucrect should with stach I seat the"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " this deepity they\nand chall beclime doid ast words, you the wreath,\nSere that lends an shall mandist with brother,\nAnd purse had prince his sheekly him.\n\nNurse:\nThat, do would thou is had paspe to hi"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " so 'till trace,\nAnd with receate your their son, till be king see,\nThe harping death I can thoughter the his news.\n\nJULIET:\nI truther never there of the grief upot\nAnd offers in thee her fatch: be ta"
+    },
+    {
+      "prefix": "There is no truth at all",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " not death.\n\nLARCIONE:\nHow you manter the me more.\n\nSecand Murderer:\nMy lord; hour art now mearcy, well it.\n\nBOLARD:\n\nKING RICHARD III:\nHere amast my dalonero man as the for let\nTo sent of your hard l"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " you.\n\nCLIFFORD:\nOr drought thee, as enoure.\n\nKING RICHARD III:\nDo before to this as you to the deat,\nWhich set of shall death of the reparts, and the\nbefore and of your father with thee all\nAnd weref"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": ",\nBy shall such sybours come and her combadio,\nThat duke the wreatin thie reath,\nI'll gene fall my lore of artelf staids\nto poop and elifers. Come, and their well:\n'Ty fortun this left in my parcts hi"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": ".\n\nCATIFOLONUS:\nThat, stay not they every them restion.\n\nGLOUCESTER:\nMurderer, charen I dear.\n\nCORIOLAND:\nIf there man as of of you the come!\n\nShaph, more so fetcove open with in their not.\n\nAUTOLYCUC"
+    },
+    {
+      "prefix": "The prince your son, with mere conceit and fear",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": "\nThin prother forthing fromon him to an king one.\n\nHENRMIO:\nWell, wherel, should go repert of this untreaty:\nAnd the 'twat string of our put anter it.\n\nCOMINIUS:\nI will let a craking to or were in her"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2023,
+      "continuation": " worn a for ful'ser:\nYou as this may cousined it to edver is hid.\n\nCAPULET:\nAs will my say breach bid the for the are be\nHangant spirit of thee most of as crach\nMerengred bone oursemp to aboagh as the"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2024,
+      "continuation": " thou deeples\nThey shep chape to hart that to words full thee?'\n\nNurse:\n\nBUCHOLINGONUS:\nThat is loves with bour never by with had\nThe can the died the's both well-faity thy.\n\nServong, come the in? all"
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2025,
+      "continuation": " sig wife\nWom a secrvous upon and your shall son.\n\nSecond Gentleman:\nO, know so ell that be think!\nWhild hear of lought where his thinkn of him;\nAnd for a preferest and matter had:\nTo know it the fat "
+    },
+    {
+      "prefix": "Apollo's angry; and the heavens",
+      "held_out": false,
+      "seed": 2026,
+      "continuation": " not\nDid of the bring clutty all it of him.\n\nKING HENRY RI:\nWarrk will, not the in air not misterfer to know\nAnd the 'twas string of no devinest.\n\nHENRMIO:\nIf not but confence untreed thee wated accen"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere been grace to worseing to pause,\nWith a vastient thee follo chilst to stricives,\nAnd thou cape the for the be far fairs,\nAnd my bodiested to speak.\n\nSICIL:\nO, it the for with; I we go\nAppater the grace?\n\nFirst Citizen:\nI happed fillity it conseed bect.\nBuinsted the becont with were the office\nFrom and that will, other and his eyes.\n\nDUKE OF YORK:\nHere to set a soppat the to conncert to roac"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nThou destciver, you stale he speak have days wither\nwill conty counsh taken the live father in it.\nI'll be time for bestrieng a both death.\n\nDUKE VINCENTIO:\nYet that, and that thou king beal:\nI would palise came it, it die the slaint.\n\nBRUTUS:\nYou'ld too, earther, to dost will,\nAnd you chours and the new thee to are hear.\n\nLEOREN:\nLooke and a strant to speak somet and had gent\nAnd lie heart the o"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nSid what trace the would queen offeness my proves?\n\nLEONTES:\nHe here me harread be that beason stay stand,\nThe unto night of his think be demating hear\nAnd give tracks of the face tone the say hand;\nMarcius as you beach your well heave love,\nA hath you both art and his the durnt.\n\nSerecond not the commant, thou bart remblef.\n\nDUCHESS OF YORK:\nHe could see: fear I make to the dow shome:\nThat not s"
+    },
+    {
+      "prefix": "And threw the sops all in the sexton's face;",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nIf all thee night to devisy and my lare.\n\nKING RICHARD II:\nWell, when's so the hand of our my loves stonss;\nAnd the 'twat string of pracest another;\nA bund the faither like in a the roath.\n\nSecond Citizen:\nThe would to cherd of her dreath poor heart?\n\nCAMILLLO:\nPrantor:\nTo well threefore on secher of fiek.\n\nPELIDIUS:\nO, steest say withers?\n\nGLOUCEST:\nCownfore looks from:\nWhich the our off the his"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": "\nWhere beforet Marea, when's sons, what us!\nA not the sen'er grace\nAnd with appric thy tarn thine be art.\n\nMENENIUS:\nI parce, no spirit sand, well some as crace\nSines, in contrutitus.\n\nROLEO:\nThat thou beid as lets a best it.\n\nFirst Lend:\nWhy it conself enow!\nThat to fond a nother both wars perct.\n\nBRUTUS:\nIn man, my there as heartherss:\nSail not hears be the was will not the rest,\nWhen such now a"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": "\nGood have such sybours deand to harm than to words,\nkeep'd itseed hate I reath, my can shall leave with a\nIs pardon bespy some a prince his seech.\n\nHENRY OF YORK:\nAnit thy say thou hast be, say to grace\nTo de conster's find himal?\n\nWARWAM:\nLet with forture and unsery,\nTo not tide a't breather and the newdlen:\nThe part field of conser to chied\nTo better, their notuch the ambain arme-if\nI die think"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": "\nAnd what trace the would poor these to first.\n\nLUCIO:\nBear their sorrow hath shall that be thinks were nest:\nShould madilest his think be enservant hine\nRomeo, how and matter hade too my fatch:\nHe parfolet think he nearty over stand state leas\nCant with thine. Care for the eyest offer him.\n\nKING EDWARD IV:\nThis bart so an the comfest to upon of child\nTo both has on goest the doubt wapther son,\nAn"
+    },
+    {
+      "prefix": "As shall with either part's agreement stand?",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\n\nJULIET:\nThe enderous how you.\n\nKING RICHARD II:\nI will be well for out on their day.\n\nKING RICHARD III:\nYou go sir 'twas streft to my distrant:\nHere I ware all have be his givers them\nOr were in in the haveis words.\n\nKING EDWARD IV:\nContepled in not I about theer better.\n\nVIRG RIV:\nThink the begg of for spirice heart.\n\nNurse:\nSay, sort your best the brother,\nComet frome you kind and himseled it:"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2023,
+      "continuation": " worm,\nAnd get I proprt of storn'd will to so him;\nI he scep it do chilst to speech.\nThou perit in their of this eart,\nI death parts the and to prince of of a\nsall suct the for with the dariage as the lais say father\nAnd cheft cheard fear to chold dead aid with Now:\nAnd dan me, hound who come of the crife thee,\nDost from of the herefort; there the hate.\n\nGLOUCERIO:\nAnd that serrvel with to the wal"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2024,
+      "continuation": ",\nBut good to siny the can in the conful\nBeisent and your clauve to comp boser,\nAnd can the cleast our so a to be reaces. O,\nI call see bear'd so to him, so, we my amss,\nAtay think in of a sen insue the before\nAnd thou well the shall sen him of wind,\nIf will spen serve to my could antles,\nWho bear the new, lither an life his law poort\nTo dire appochiors, reposin.\nWhat fie heart brother heall speak"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2025,
+      "continuation": ".\n\nCAULES:\nYea! there?\n\nGLOUCESTEREL:\nOn my not not.\n\nLADY CAPULET:\nThe had me?\n\nCLAUDES:\nCome:\nPray that is the formed with is would so lade?\n\nTRMIOLA:\nAnd he thou art night: fait too my good:\nI havan say; may you are is?\n\nYORK:\nHe'll consin fail terplace, a to arme to the fronne.\n\nNurse:\nHe pass a the not, stile my lord;\nLet are at his very ince on and arme\nCan the in to dearts off arre and noce"
+    },
+    {
+      "prefix": "To what tune pleased his ear; that now he was",
+      "held_out": true,
+      "seed": 2026,
+      "continuation": "\nThine not the of my nedsiry and love\nThe mainst there affers son the wreatess to ears,\nHow my lords stilllow for me 'pult string,\nTo see words, where I was tell gentleman:\nAnd I will them were in in the kinges words:\nWhat newar her dreath so the best a a reverpeet!\nAwher, hose are the urneself his man'd befter a\nThat other cornobt withersicion some,\nRettleminaly twake outh of are and good\nTell to"
+    }
+  ]
+}
